@@ -4,8 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>IELTS Listening - Opening a Bank Account</title>
+<title>IELTS Listening - Tourist Attractions in Manham</title>
 
 <style>
 * {
@@ -20,7 +19,6 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* LOGO */
 .brand {
     max-width: 1400px;
     margin: 0 auto 18px;
@@ -59,7 +57,6 @@ body {
     margin-top: 5px;
 }
 
-/* PAPER */
 .paper {
     background: white;
     max-width: 1400px;
@@ -69,7 +66,6 @@ body {
     box-shadow: 0 2px 8px #ccc;
 }
 
-/* AUDIO */
 .audio-box {
     background: #f2f5f9;
     border: 1px solid #d5dce5;
@@ -89,7 +85,6 @@ body {
     width: 100%;
 }
 
-/* TEST HEADING */
 .top-heading {
     display: flex;
     gap: 45px;
@@ -105,80 +100,59 @@ body {
     font-weight: bold;
     font-size: 16px;
     line-height: 1.9;
-    margin-bottom: 35px;
+    margin-bottom: 30px;
 }
 
-/* TEST LAYOUT */
-.test-layout {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 35px;
-    align-items: start;
-}
-
-.left-section {
-    border: 2px solid #999;
-    border-bottom: 2px solid #777;
-    padding: 0 18px 15px;
-}
-
-.right-section {
-    border: 2px solid #999;
-    padding: 0 18px 15px;
-    margin-top: -150px;
-}
-
-.form-title {
-    text-align: center;
+.section-title {
+    font-size: 19px;
     font-weight: bold;
-    font-size: 17px;
-    padding: 3px;
-    margin-bottom: 32px;
-    border-top: 1px solid #aaa;
-    font-family: Arial, sans-serif;
+    font-family: Georgia, serif;
+    margin: 25px 0 15px;
+    border-bottom: 1px solid #aaa;
+    padding-bottom: 10px;
 }
 
-.example-row {
-    display: grid;
-    grid-template-columns: 38% 62%;
+.question-box {
+    border: 2px solid #999;
+    padding: 20px 25px;
     margin-bottom: 25px;
-    font-size: 15px;
-    font-style: italic;
 }
 
-.example-title {
+.question {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.question:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.question-title {
+    font-size: 16px;
     font-weight: bold;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
+    line-height: 1.5;
 }
 
-.example-answer {
-    font-weight: normal;
-}
-
-.example-answer u {
-    font-weight: bold;
-}
-
-/* QUESTIONS */
-.question-row {
-    display: grid;
-    grid-template-columns: 38% 62%;
-    align-items: center;
-    min-height: 52px;
-    gap: 5px;
-}
-
-.question-label {
+.option {
+    display: block;
     font-size: 15px;
-    font-weight: bold;
+    margin: 10px 0;
+    padding: 8px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    line-height: 1.5;
 }
 
-.answer-area {
-    font-size: 15px;
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 4px;
+.option:hover {
+    background: #f2f5f9;
+}
+
+.option input {
+    margin-right: 9px;
+    cursor: pointer;
 }
 
 .answer-input {
@@ -186,9 +160,10 @@ body {
     border-bottom: 1px dotted #333;
     outline: none;
     background: transparent;
-    width: 145px;
-    padding: 4px 2px;
-    font-size: 15px;
+    width: 220px;
+    max-width: 100%;
+    padding: 7px 3px;
+    font-size: 16px;
     color: #111;
     font-family: Arial, sans-serif;
     border-radius: 0;
@@ -209,45 +184,21 @@ body {
     background: #fff5f5;
 }
 
-.right-section .question-row {
-    grid-template-columns: 40% 60%;
-    min-height: 53px;
+.option.correct-option {
+    background: #f0fff4;
+    color: green;
 }
 
-.right-section .answer-input {
-    width: 150px;
+.option.wrong-option {
+    background: #fff5f5;
+    color: red;
 }
 
-.right-heading {
-    font-family: Georgia, serif;
-    font-size: 15px;
-    font-style: italic;
-    margin-bottom: 20px;
-}
-
-.request-row {
-    border-bottom: 2px solid #888;
-    margin: 0 -18px;
-    padding: 0 18px 12px;
-}
-
-.request-answer {
-    margin-left: 40%;
-    margin-top: 5px;
-}
-
-.transfer-text {
-    margin-left: 40%;
-    margin-top: 12px;
-    font-size: 14px;
-}
-
-/* ANSWER FEEDBACK */
 .answer-result {
     display: block;
     width: 100%;
     font-size: 13px;
-    margin-top: 5px;
+    margin-top: 8px;
     line-height: 1.5;
 }
 
@@ -266,11 +217,11 @@ body {
     font-weight: bold;
 }
 
-/* BUTTONS */
 .button-area {
     display: flex;
     gap: 12px;
     margin-top: 25px;
+    flex-wrap: wrap;
 }
 
 button {
@@ -299,7 +250,6 @@ button {
     background: #ccc;
 }
 
-/* FINAL RESULT */
 .result {
     margin-top: 20px;
     padding: 18px;
@@ -334,9 +284,7 @@ button {
     margin-top: 0;
 }
 
-/* MOBILE */
 @media(max-width: 850px) {
-
     body {
         padding: 10px;
     }
@@ -345,400 +293,234 @@ button {
         padding: 20px 15px;
     }
 
-    .test-layout {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
-
-    .right-section {
-        margin-top: 0;
-    }
-
     .top-heading {
         font-size: 17px;
         gap: 20px;
     }
 
-    .question-row,
-    .right-section .question-row {
-        grid-template-columns: 40% 60%;
+    .question-box {
+        padding: 15px;
     }
 
-    .answer-input {
-        max-width: 100%;
-    }
-
-    .request-answer,
-    .transfer-text {
-        margin-left: 40%;
+    .brand-name {
+        font-size: 16px;
     }
 }
 
 @media(max-width: 450px) {
-
-    .question-row,
-    .right-section .question-row {
-        grid-template-columns: 1fr;
-        padding: 9px 0;
-        gap: 5px;
-    }
-
-    .example-row {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .answer-input {
-        width: 130px;
-    }
-
-    .request-answer,
-    .transfer-text {
-        margin-left: 0;
+    .brand {
+        padding: 15px;
     }
 
     .brand-name {
-        font-size: 15px;
+        font-size: 14px;
     }
 
-    .brand {
-        padding: 15px;
+    .answer-input {
+        width: 180px;
     }
 
     .button-area button {
         padding: 11px 18px;
     }
 }
-
 </style>
 </head>
 
 <body>
 
-<!-- LOGO -->
 <div class="brand">
-
     <div class="logo">AS</div>
-
     <div>
-        <div class="brand-name">
-            ABDUKHAMIDOV SHOXRUXBEK
-        </div>
-
-        <div class="brand-subtitle">
-            IELTS LISTENING PRACTICE
-        </div>
+        <div class="brand-name">ABDUKHAMIDOV SHOXRUXBEK</div>
+        <div class="brand-subtitle">IELTS LISTENING PRACTICE</div>
     </div>
-
 </div>
-
 
 <div class="paper">
 
-    <!-- AUDIO PLAYER -->
     <div class="audio-box">
-
         <div class="audio-title">
-            🎧 Test 10 - Opening a Bank Account
+            🎧 Test 53 - Tourist Attractions in Manham
         </div>
 
         <audio controls preload="metadata">
-            <source src="Test 10 Opening a bank account.mp3" type="audio/mpeg">
+            <source src="test10.mp3" type="audio/mpeg">
             Your browser does not support audio.
         </audio>
-
     </div>
 
-
-    <!-- TEST HEADING -->
     <div class="top-heading">
-
-        <span>SECTION 1</span>
-
-        <span><i>Questions 1-10</i></span>
-
+        <span>SECTION 2</span>
+        <span><i>Questions 11-20</i></span>
     </div>
-
 
     <div class="instructions">
-
-        Complete the form below.<br>
-        Write ONE WORD AND/OR A NUMBER for each answer.
-
+        Questions 11-15<br>
+        Choose the correct letter, A, B or C.
+        <br><br>
+        Questions 16-20<br>
+        Complete the sentences below.
+        Write NO MORE THAN TWO WORDS for each answer.
     </div>
 
+    <div class="section-title">
+        Questions 11-15
+    </div>
 
-    <div class="test-layout">
+    <div class="question-box">
 
-        <!-- LEFT SIDE -->
-        <div class="left-section">
-
-            <div class="form-title">
-                OPENING A BANK ACCOUNT
+        <div class="question" id="question11">
+            <div class="question-title">
+                11. Why did a port originally develop at Manham?
             </div>
 
+            <label class="option">
+                <input type="radio" name="q11" value="A">
+                A. It was safe from enemy attack.
+            </label>
 
-            <div class="example-row">
+            <label class="option">
+                <input type="radio" name="q11" value="B">
+                B. It was convenient for river transport.
+            </label>
 
-                <div>
-                    <div class="example-title">Example</div>
-                    Application for a
-                </div>
-
-                <div>
-                    <div class="example-title">Answer</div>
-
-                    <span class="example-answer">
-                        <u>Current</u> bank account
-                    </span>
-                </div>
-
-            </div>
-
-
-            <!-- QUESTION 1 -->
-            <div class="question-row">
-
-                <div class="question-label">
-                    Type of current account:
-                </div>
-
-                <div class="answer-area">
-                    <span>The</span>
-                    <input class="answer-input" id="q1">
-                    <span>'account</span>
-                </div>
-
-            </div>
-
-
-            <!-- FULL NAME -->
-            <div class="question-row">
-
-                <div class="question-label">
-                    Full name of applicant:
-                </div>
-
-                <div class="answer-area">
-                    Pieter Henes
-                </div>
-
-            </div>
-
-
-            <!-- QUESTION 2 -->
-            <div class="question-row">
-
-                <div class="question-label">
-                    Date of birth:
-                </div>
-
-                <div class="answer-area">
-                    <span>2.</span>
-                    <input class="answer-input" id="q2">
-                </div>
-
-            </div>
-
-
-            <!-- JOINT ACCOUNT -->
-            <div class="question-row">
-
-                <div class="question-label">
-                    Joint account holder(s):
-                </div>
-
-                <div class="answer-area">
-                    No
-                </div>
-
-            </div>
-
-
-            <!-- QUESTION 3 -->
-            <div class="question-row">
-
-                <div class="question-label">
-                    Current address:
-                </div>
-
-                <div class="answer-area">
-                    <input class="answer-input" id="q3">
-                    <span>Exeter</span>
-                </div>
-
-            </div>
-
-
-            <!-- QUESTION 4 -->
-            <div class="question-row">
-
-                <div class="question-label">
-                    Time at current address:
-                </div>
-
-                <div class="answer-area">
-                    <span>4.</span>
-                    <input class="answer-input" id="q4">
-                </div>
-
-            </div>
-
-
-            <!-- PREVIOUS ADDRESS -->
-            <div class="question-row">
-
-                <div class="question-label">
-                    Previous address:
-                </div>
-
-                <div class="answer-area">
-                    Rielsdorf 2, Utrecht, Holland
-                </div>
-
-            </div>
-
-
-            <!-- QUESTION 5 -->
-            <div class="question-row">
-
-                <div class="question-label">
-                    Telephone:
-                </div>
-
-                <div class="answer-area">
-                    <b>work 5.</b>
-                    <input class="answer-input" id="q5">
-                </div>
-
-            </div>
-
-
-            <!-- HOME TELEPHONE -->
-            <div class="question-row">
-
-                <div></div>
-
-                <div class="answer-area">
-                    home 796431
-                </div>
-
-            </div>
-
+            <label class="option">
+                <input type="radio" name="q11" value="C">
+                C. It had a good position on the sea coast.
+            </label>
         </div>
 
-
-        <!-- RIGHT SIDE -->
-        <div>
-
-            <div class="right-heading">
-                Test 3
+        <div class="question" id="question12">
+            <div class="question-title">
+                12. What caused Manham's sudden expansion during the Industrial Revolution?
             </div>
 
-            <div class="right-section">
+            <label class="option">
+                <input type="radio" name="q12" value="A">
+                A. Improvement in mining techniques.
+            </label>
 
+            <label class="option">
+                <input type="radio" name="q12" value="B">
+                B. Increase in demand for metals.
+            </label>
 
-                <!-- QUESTION 6 -->
-                <div class="question-row">
+            <label class="option">
+                <input type="radio" name="q12" value="C">
+                C. Discovery of tin.
+            </label>
+        </div>
 
-                    <div class="question-label">
-                        Occupation:
-                    </div>
-
-                    <div class="answer-area">
-                        <span>6.</span>
-                        <input class="answer-input" id="q6">
-                    </div>
-
-                </div>
-
-
-                <!-- QUESTION 7 -->
-                <div class="question-row">
-
-                    <div class="question-label">
-                        Identity (security):
-                    </div>
-
-                    <div class="answer-area">
-                        <span>Name of his</span>
-                        <span>7.</span>
-                        <input class="answer-input" id="q7">
-                        <span>: Siti</span>
-                    </div>
-
-                </div>
-
-
-                <!-- QUESTION 8 -->
-                <div class="question-row">
-
-                    <div class="question-label">
-                        Opening sum:
-                    </div>
-
-                    <div class="answer-area">
-                        <b>8 £</b>
-                        <input class="answer-input" id="q8">
-                    </div>
-
-                </div>
-
-
-                <div class="transfer-text">
-                    to be transferred from Fransen Bank, Utrecht
-                </div>
-
-
-                <!-- QUESTION 9 -->
-                <div class="question-row">
-
-                    <div class="question-label">
-                        Statements:
-                    </div>
-
-                    <div class="answer-area">
-                        <span>Every 9.</span>
-                        <input class="answer-input" id="q9">
-                    </div>
-
-                </div>
-
-
-                <!-- QUESTION 10 -->
-                <div class="request-row">
-
-                    <div class="question-row">
-
-                        <div class="question-label">
-                            Requests:
-                        </div>
-
-                        <div class="answer-area">
-                            Supply information about the bank's
-                        </div>
-
-                    </div>
-
-                    <div class="request-answer">
-
-                        <span>10.</span>
-                        <input class="answer-input" id="q10">
-                        <span>service</span>
-
-                    </div>
-
-                </div>
-
+        <div class="question" id="question13">
+            <div class="question-title">
+                13. Why did rocks have to be sent away from Manham to be processed?
             </div>
 
+            <label class="option">
+                <input type="radio" name="q13" value="A">
+                A. Shortage of fuel.
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q13" value="B">
+                B. Poor transport systems.
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q13" value="C">
+                C. Lack of skills among local people.
+            </label>
+        </div>
+
+        <div class="question" id="question14">
+            <div class="question-title">
+                14. What happened when the port declined in the twentieth century?
+            </div>
+
+            <label class="option">
+                <input type="radio" name="q14" value="A">
+                A. Workers went away.
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q14" value="B">
+                B. Traditional skills were lost.
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q14" value="C">
+                C. Buildings were used for new purposes.
+            </label>
+        </div>
+
+        <div class="question" id="question15">
+            <div class="question-title">
+                15. What did Manham Trust hope to do?
+            </div>
+
+            <label class="option">
+                <input type="radio" name="q15" value="A">
+                A. Discover the original port location.
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q15" value="B">
+                B. Provide jobs for unemployed people.
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q15" value="C">
+                C. Rebuild the port complex.
+            </label>
         </div>
 
     </div>
 
+    <div class="section-title">
+        Questions 16-20
+    </div>
 
-    <!-- BUTTONS -->
+    <div class="question-box">
+
+        <div class="question" id="question16">
+            <div class="question-title">
+                16. Specially adapted miners' __________ take visitors into the mountain.
+            </div>
+            <input class="answer-input" id="q16" type="text" autocomplete="off">
+        </div>
+
+        <div class="question" id="question17">
+            <div class="question-title">
+                17. The mine is __________ and enclosed – unsuitable for children and animals.
+            </div>
+            <input class="answer-input" id="q17" type="text" autocomplete="off">
+        </div>
+
+        <div class="question" id="question18">
+            <div class="question-title">
+                18. Village school: classrooms and a special exhibition of __________.
+            </div>
+            <input class="answer-input" id="q18" type="text" autocomplete="off">
+        </div>
+
+        <div class="question" id="question19">
+            <div class="question-title">
+                19. A __________ is recommended.
+            </div>
+            <input class="answer-input" id="q19" type="text" autocomplete="off">
+        </div>
+
+        <div class="question" id="question20">
+            <div class="question-title">
+                20. 'The George' (old sailing ship): children shouldn't use the __________.
+            </div>
+            <input class="answer-input" id="q20" type="text" autocomplete="off">
+        </div>
+
+    </div>
+
     <div class="button-area">
-
         <button class="submit-btn" onclick="checkAnswers()">
             Submit ✓
         </button>
@@ -746,15 +528,11 @@ button {
         <button class="clear-btn" onclick="clearAnswers()">
             Clear
         </button>
-
     </div>
 
-
-    <!-- RESULT -->
     <div class="result" id="result"></div>
 
 </div>
-
 
 <script>
 
@@ -763,79 +541,121 @@ button {
 // =================================
 
 const correctAnswers = {
-
-    1: "select",
-    2: "27.01.1973",
-    3: "15 Riverside",
-    4: "2 weeks",
-    5: "616295",
-    6: "engineer",
-    7: "mother",
-    8: "2000",
-    9: "month",
-    10: "internet"
-
+    11: ["B"],
+    12: ["B"],
+    13: ["A"],
+    14: ["A"],
+    15: ["C"],
+    16: ["trains"],
+    17: ["dark"],
+    18: ["games"],
+    19: ["guided tour"],
+    20: ["ladder", "ladders"]
 };
 
 
 // =================================
-// ANSWER CHECK FUNCTION
+// NORMALIZE ANSWER
 // =================================
 
 function normalizeAnswer(answer) {
-
-    return answer
+    return String(answer)
         .trim()
         .toLowerCase()
         .replace(/\s+/g, " ");
-
 }
 
 
+// =================================
+// HTML SECURITY
+// =================================
+
+function escapeHTML(text) {
+    return String(text).replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+    })[char]);
+}
+
+
+// =================================
+// GET USER ANSWER
+// =================================
+
+function getUserAnswer(number) {
+
+    if (number <= 15) {
+
+        const selected = document.querySelector(
+            'input[name="q' + number + '"]:checked'
+        );
+
+        return selected ? selected.value : "";
+    }
+
+    const input = document.getElementById("q" + number);
+
+    return input ? input.value : "";
+}
+
+
+// =================================
+// CHECK ANSWERS
+// =================================
+
 function checkAnswers() {
 
-    let answered = 0;
     let correct = 0;
     let incorrect = 0;
     let unanswered = 0;
 
     let details = "";
 
-    for (let i = 1; i <= 10; i++) {
+    for (let i = 11; i <= 20; i++) {
+
+        const userAnswer = normalizeAnswer(getUserAnswer(i));
+
+        const validAnswers = correctAnswers[i].map(
+            answer => normalizeAnswer(answer)
+        );
+
+        const question = document.getElementById("question" + i);
 
         const input = document.getElementById("q" + i);
 
-        const userAnswer = normalizeAnswer(input.value);
+        // REMOVE OLD RESULTS
 
-        const correctAnswer = normalizeAnswer(correctAnswers[i]);
+        question.querySelectorAll(".answer-result").forEach(el => {
+            el.remove();
+        });
 
-        // Remove previous colors
-        input.classList.remove("correct", "wrong");
+        question.querySelectorAll(".option").forEach(el => {
+            el.classList.remove("correct-option", "wrong-option");
+        });
 
-        // Remove previous feedback
-        const oldResult = document.getElementById("result-q" + i);
-
-        if (oldResult) {
-            oldResult.remove();
+        if (input) {
+            input.classList.remove("correct", "wrong");
         }
 
-        const resultText = document.createElement("div");
+        const feedback = document.createElement("div");
 
-        resultText.id = "result-q" + i;
+        feedback.className = "answer-result";
 
-        resultText.className = "answer-result";
+        const correctAnswer = validAnswers.join(" / ");
 
+        // NOT ANSWERED
 
-        // EMPTY ANSWER
         if (userAnswer === "") {
 
             unanswered++;
 
-            resultText.classList.add("empty-text");
+            feedback.classList.add("empty-text");
 
-            resultText.textContent =
-                "○ Not answered | Correct answer: " +
-                correctAnswers[i];
+            feedback.textContent =
+                "○ Not answered | Correct answer: " + correctAnswer;
 
             details += `
                 <p>
@@ -845,24 +665,26 @@ function checkAnswers() {
                     </span>
                     <br>
                     Correct answer:
-                    <b>${correctAnswers[i]}</b>
+                    <b style="color:green">
+                        ${escapeHTML(correctAnswer)}
+                    </b>
                 </p>
             `;
-
         }
 
-
         // CORRECT ANSWER
-        else if (userAnswer === correctAnswer) {
 
-            answered++;
+        else if (validAnswers.includes(userAnswer)) {
+
             correct++;
 
-            input.classList.add("correct");
+            feedback.classList.add("correct-text");
 
-            resultText.classList.add("correct-text");
+            feedback.textContent = "✓ Correct!";
 
-            resultText.textContent = "✓ Correct!";
+            if (input) {
+                input.classList.add("correct");
+            }
 
             details += `
                 <p>
@@ -871,26 +693,26 @@ function checkAnswers() {
                         ✓ Correct
                     </span>
                     <br>
-                    Your answer: <b>${input.value}</b>
+                    Your answer:
+                    <b>${escapeHTML(userAnswer)}</b>
                 </p>
             `;
-
         }
 
+        // WRONG ANSWER
 
-        // INCORRECT ANSWER
         else {
 
-            answered++;
             incorrect++;
 
-            input.classList.add("wrong");
+            feedback.classList.add("wrong-text");
 
-            resultText.classList.add("wrong-text");
+            feedback.textContent =
+                "✗ Incorrect | Correct answer: " + correctAnswer;
 
-            resultText.textContent =
-                "✗ Incorrect | Correct answer: " +
-                correctAnswers[i];
+            if (input) {
+                input.classList.add("wrong");
+            }
 
             details += `
                 <p>
@@ -899,21 +721,44 @@ function checkAnswers() {
                         ✗ Incorrect
                     </span>
                     <br>
-                    Your answer: <b>${input.value}</b>
+                    Your answer:
+                    <b style="color:red">
+                        ${escapeHTML(userAnswer)}
+                    </b>
                     <br>
                     Correct answer:
                     <b style="color:green">
-                        ${correctAnswers[i]}
+                        ${escapeHTML(correctAnswer)}
                     </b>
                 </p>
             `;
-
         }
 
+        // HIGHLIGHT CORRECT OPTIONS 11-15
 
-        // Show result below input
-        input.insertAdjacentElement("afterend", resultText);
+        if (i <= 15) {
 
+            question.querySelectorAll(".option").forEach(label => {
+
+                const radio = label.querySelector("input");
+
+                const optionValue = normalizeAnswer(radio.value);
+
+                if (validAnswers.includes(optionValue)) {
+                    label.classList.add("correct-option");
+                }
+
+                if (
+                    radio.checked &&
+                    !validAnswers.includes(optionValue)
+                ) {
+                    label.classList.add("wrong-option");
+                }
+
+            });
+        }
+
+        question.appendChild(feedback);
     }
 
 
@@ -923,10 +768,13 @@ function checkAnswers() {
 
     const result = document.getElementById("result");
 
+    const checkedCount = correct + incorrect + unanswered;
+
+    const percentage = Math.round((correct / 10) * 100);
+
     result.style.display = "block";
 
     result.innerHTML = `
-
         <h3>📊 TEST RESULT</h3>
 
         <div class="score-number">
@@ -946,7 +794,11 @@ function checkAnswers() {
         </p>
 
         <p>
-            Answered: ${answered}/10
+            Checked questions: ${checkedCount}/10
+        </p>
+
+        <p>
+            Percentage: ${percentage}%
         </p>
 
         <div class="result-details">
@@ -956,15 +808,12 @@ function checkAnswers() {
             ${details}
 
         </div>
-
     `;
 
-    // Show result
     result.scrollIntoView({
         behavior: "smooth",
         block: "nearest"
     });
-
 }
 
 
@@ -974,20 +823,30 @@ function checkAnswers() {
 
 function clearAnswers() {
 
-    for (let i = 1; i <= 10; i++) {
+    for (let i = 11; i <= 20; i++) {
 
         const input = document.getElementById("q" + i);
 
-        input.value = "";
-
-        input.classList.remove("correct", "wrong");
-
-        const oldResult = document.getElementById("result-q" + i);
-
-        if (oldResult) {
-            oldResult.remove();
+        if (input) {
+            input.value = "";
+            input.classList.remove("correct", "wrong");
         }
 
+        document.querySelectorAll(
+            'input[name="q' + i + '"]'
+        ).forEach(radio => {
+            radio.checked = false;
+        });
+
+        const question = document.getElementById("question" + i);
+
+        question.querySelectorAll(".answer-result").forEach(el => {
+            el.remove();
+        });
+
+        question.querySelectorAll(".option").forEach(el => {
+            el.classList.remove("correct-option", "wrong-option");
+        });
     }
 
     const result = document.getElementById("result");
@@ -995,7 +854,6 @@ function clearAnswers() {
     result.innerHTML = "";
 
     result.style.display = "none";
-
 }
 
 </script>
