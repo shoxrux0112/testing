@@ -1,0 +1,1004 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IELTS Listening - Opening a Bank Account</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    background: #eeeeee;
+    color: #111;
+    font-family: Arial, sans-serif;
+}
+
+/* LOGO */
+.brand {
+    max-width: 1400px;
+    margin: 0 auto 18px;
+    background: #172b4d;
+    color: white;
+    padding: 18px 25px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    background: white;
+    color: #172b4d;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.brand-name {
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.brand-subtitle {
+    font-size: 12px;
+    color: #cbd5e1;
+    margin-top: 5px;
+}
+
+/* PAPER */
+.paper {
+    background: white;
+    max-width: 1400px;
+    min-height: 750px;
+    margin: auto;
+    padding: 35px 45px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+/* AUDIO */
+.audio-box {
+    background: #f2f5f9;
+    border: 1px solid #d5dce5;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 30px;
+}
+
+.audio-title {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #172b4d;
+}
+
+.audio-box audio {
+    width: 100%;
+}
+
+/* TEST HEADING */
+.top-heading {
+    display: flex;
+    gap: 45px;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.instructions {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+/* TEST LAYOUT */
+.test-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: start;
+}
+
+.left-section {
+    border: 2px solid #999;
+    border-bottom: 2px solid #777;
+    padding: 0 18px 15px;
+}
+
+.right-section {
+    border: 2px solid #999;
+    padding: 0 18px 15px;
+    margin-top: -150px;
+}
+
+.form-title {
+    text-align: center;
+    font-weight: bold;
+    font-size: 17px;
+    padding: 3px;
+    margin-bottom: 32px;
+    border-top: 1px solid #aaa;
+    font-family: Arial, sans-serif;
+}
+
+.example-row {
+    display: grid;
+    grid-template-columns: 38% 62%;
+    margin-bottom: 25px;
+    font-size: 15px;
+    font-style: italic;
+}
+
+.example-title {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.example-answer {
+    font-weight: normal;
+}
+
+.example-answer u {
+    font-weight: bold;
+}
+
+/* QUESTIONS */
+.question-row {
+    display: grid;
+    grid-template-columns: 38% 62%;
+    align-items: center;
+    min-height: 52px;
+    gap: 5px;
+}
+
+.question-label {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.answer-area {
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.answer-input {
+    border: none;
+    border-bottom: 1px dotted #333;
+    outline: none;
+    background: transparent;
+    width: 145px;
+    padding: 4px 2px;
+    font-size: 15px;
+    color: #111;
+    font-family: Arial, sans-serif;
+    border-radius: 0;
+}
+
+.answer-input:focus {
+    border-bottom: 2px solid #2877bd;
+    background: #f5f9ff;
+}
+
+.answer-input.correct {
+    border-bottom: 2px solid green;
+    background: #f0fff4;
+}
+
+.answer-input.wrong {
+    border-bottom: 2px solid red;
+    background: #fff5f5;
+}
+
+.right-section .question-row {
+    grid-template-columns: 40% 60%;
+    min-height: 53px;
+}
+
+.right-section .answer-input {
+    width: 150px;
+}
+
+.right-heading {
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.request-row {
+    border-bottom: 2px solid #888;
+    margin: 0 -18px;
+    padding: 0 18px 12px;
+}
+
+.request-answer {
+    margin-left: 40%;
+    margin-top: 5px;
+}
+
+.transfer-text {
+    margin-left: 40%;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* ANSWER FEEDBACK */
+.answer-result {
+    display: block;
+    width: 100%;
+    font-size: 13px;
+    margin-top: 5px;
+    line-height: 1.5;
+}
+
+.correct-text {
+    color: #16803c;
+    font-weight: bold;
+}
+
+.wrong-text {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+.empty-text {
+    color: #d97706;
+    font-weight: bold;
+}
+
+/* BUTTONS */
+.button-area {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+button {
+    padding: 11px 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    border-radius: 5px;
+}
+
+.submit-btn {
+    background: #2377bd;
+    color: white;
+}
+
+.submit-btn:hover {
+    background: #155b96;
+}
+
+.clear-btn {
+    background: #ddd;
+    color: #111;
+}
+
+.clear-btn:hover {
+    background: #ccc;
+}
+
+/* FINAL RESULT */
+.result {
+    margin-top: 20px;
+    padding: 18px;
+    border-radius: 7px;
+    background: #f1f5f9;
+    font-size: 16px;
+    line-height: 1.7;
+    display: none;
+}
+
+.result-details {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background: white;
+}
+
+.result-details p {
+    margin: 12px 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.score-number {
+    font-size: 28px;
+    font-weight: bold;
+    color: #172b4d;
+}
+
+.result h3 {
+    margin-top: 0;
+}
+
+/* MOBILE */
+@media(max-width: 850px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .paper {
+        padding: 20px 15px;
+    }
+
+    .test-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .right-section {
+        margin-top: 0;
+    }
+
+    .top-heading {
+        font-size: 17px;
+        gap: 20px;
+    }
+
+    .question-row,
+    .right-section .question-row {
+        grid-template-columns: 40% 60%;
+    }
+
+    .answer-input {
+        max-width: 100%;
+    }
+
+    .request-answer,
+    .transfer-text {
+        margin-left: 40%;
+    }
+}
+
+@media(max-width: 450px) {
+
+    .question-row,
+    .right-section .question-row {
+        grid-template-columns: 1fr;
+        padding: 9px 0;
+        gap: 5px;
+    }
+
+    .example-row {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .answer-input {
+        width: 130px;
+    }
+
+    .request-answer,
+    .transfer-text {
+        margin-left: 0;
+    }
+
+    .brand-name {
+        font-size: 15px;
+    }
+
+    .brand {
+        padding: 15px;
+    }
+
+    .button-area button {
+        padding: 11px 18px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- LOGO -->
+<div class="brand">
+
+    <div class="logo">AS</div>
+
+    <div>
+        <div class="brand-name">
+            ABDUKHAMIDOV SHOXRUXBEK
+        </div>
+
+        <div class="brand-subtitle">
+            IELTS LISTENING PRACTICE
+        </div>
+    </div>
+
+</div>
+
+
+<div class="paper">
+
+    <!-- AUDIO PLAYER -->
+    <div class="audio-box">
+
+        <div class="audio-title">
+            🎧 Test 10 - Opening a Bank Account
+        </div>
+
+        <audio controls preload="metadata">
+            <source src="Test 10 Opening a bank account.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+
+    </div>
+
+
+    <!-- TEST HEADING -->
+    <div class="top-heading">
+
+        <span>SECTION 1</span>
+
+        <span><i>Questions 1-10</i></span>
+
+    </div>
+
+
+    <div class="instructions">
+
+        Complete the form below.<br>
+        Write ONE WORD AND/OR A NUMBER for each answer.
+
+    </div>
+
+
+    <div class="test-layout">
+
+        <!-- LEFT SIDE -->
+        <div class="left-section">
+
+            <div class="form-title">
+                OPENING A BANK ACCOUNT
+            </div>
+
+
+            <div class="example-row">
+
+                <div>
+                    <div class="example-title">Example</div>
+                    Application for a
+                </div>
+
+                <div>
+                    <div class="example-title">Answer</div>
+
+                    <span class="example-answer">
+                        <u>Current</u> bank account
+                    </span>
+                </div>
+
+            </div>
+
+
+            <!-- QUESTION 1 -->
+            <div class="question-row">
+
+                <div class="question-label">
+                    Type of current account:
+                </div>
+
+                <div class="answer-area">
+                    <span>The</span>
+                    <input class="answer-input" id="q1">
+                    <span>'account</span>
+                </div>
+
+            </div>
+
+
+            <!-- FULL NAME -->
+            <div class="question-row">
+
+                <div class="question-label">
+                    Full name of applicant:
+                </div>
+
+                <div class="answer-area">
+                    Pieter Henes
+                </div>
+
+            </div>
+
+
+            <!-- QUESTION 2 -->
+            <div class="question-row">
+
+                <div class="question-label">
+                    Date of birth:
+                </div>
+
+                <div class="answer-area">
+                    <span>2.</span>
+                    <input class="answer-input" id="q2">
+                </div>
+
+            </div>
+
+
+            <!-- JOINT ACCOUNT -->
+            <div class="question-row">
+
+                <div class="question-label">
+                    Joint account holder(s):
+                </div>
+
+                <div class="answer-area">
+                    No
+                </div>
+
+            </div>
+
+
+            <!-- QUESTION 3 -->
+            <div class="question-row">
+
+                <div class="question-label">
+                    Current address:
+                </div>
+
+                <div class="answer-area">
+                    <input class="answer-input" id="q3">
+                    <span>Exeter</span>
+                </div>
+
+            </div>
+
+
+            <!-- QUESTION 4 -->
+            <div class="question-row">
+
+                <div class="question-label">
+                    Time at current address:
+                </div>
+
+                <div class="answer-area">
+                    <span>4.</span>
+                    <input class="answer-input" id="q4">
+                </div>
+
+            </div>
+
+
+            <!-- PREVIOUS ADDRESS -->
+            <div class="question-row">
+
+                <div class="question-label">
+                    Previous address:
+                </div>
+
+                <div class="answer-area">
+                    Rielsdorf 2, Utrecht, Holland
+                </div>
+
+            </div>
+
+
+            <!-- QUESTION 5 -->
+            <div class="question-row">
+
+                <div class="question-label">
+                    Telephone:
+                </div>
+
+                <div class="answer-area">
+                    <b>work 5.</b>
+                    <input class="answer-input" id="q5">
+                </div>
+
+            </div>
+
+
+            <!-- HOME TELEPHONE -->
+            <div class="question-row">
+
+                <div></div>
+
+                <div class="answer-area">
+                    home 796431
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDE -->
+        <div>
+
+            <div class="right-heading">
+                Test 3
+            </div>
+
+            <div class="right-section">
+
+
+                <!-- QUESTION 6 -->
+                <div class="question-row">
+
+                    <div class="question-label">
+                        Occupation:
+                    </div>
+
+                    <div class="answer-area">
+                        <span>6.</span>
+                        <input class="answer-input" id="q6">
+                    </div>
+
+                </div>
+
+
+                <!-- QUESTION 7 -->
+                <div class="question-row">
+
+                    <div class="question-label">
+                        Identity (security):
+                    </div>
+
+                    <div class="answer-area">
+                        <span>Name of his</span>
+                        <span>7.</span>
+                        <input class="answer-input" id="q7">
+                        <span>: Siti</span>
+                    </div>
+
+                </div>
+
+
+                <!-- QUESTION 8 -->
+                <div class="question-row">
+
+                    <div class="question-label">
+                        Opening sum:
+                    </div>
+
+                    <div class="answer-area">
+                        <b>8 £</b>
+                        <input class="answer-input" id="q8">
+                    </div>
+
+                </div>
+
+
+                <div class="transfer-text">
+                    to be transferred from Fransen Bank, Utrecht
+                </div>
+
+
+                <!-- QUESTION 9 -->
+                <div class="question-row">
+
+                    <div class="question-label">
+                        Statements:
+                    </div>
+
+                    <div class="answer-area">
+                        <span>Every 9.</span>
+                        <input class="answer-input" id="q9">
+                    </div>
+
+                </div>
+
+
+                <!-- QUESTION 10 -->
+                <div class="request-row">
+
+                    <div class="question-row">
+
+                        <div class="question-label">
+                            Requests:
+                        </div>
+
+                        <div class="answer-area">
+                            Supply information about the bank's
+                        </div>
+
+                    </div>
+
+                    <div class="request-answer">
+
+                        <span>10.</span>
+                        <input class="answer-input" id="q10">
+                        <span>service</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- BUTTONS -->
+    <div class="button-area">
+
+        <button class="submit-btn" onclick="checkAnswers()">
+            Submit ✓
+        </button>
+
+        <button class="clear-btn" onclick="clearAnswers()">
+            Clear
+        </button>
+
+    </div>
+
+
+    <!-- RESULT -->
+    <div class="result" id="result"></div>
+
+</div>
+
+
+<script>
+
+// =================================
+// CORRECT ANSWERS
+// =================================
+
+const correctAnswers = {
+
+    1: "select",
+    2: "27.01.1973",
+    3: "15 Riverside",
+    4: "2 weeks",
+    5: "616295",
+    6: "engineer",
+    7: "mother",
+    8: "2000",
+    9: "month",
+    10: "internet"
+
+};
+
+
+// =================================
+// ANSWER CHECK FUNCTION
+// =================================
+
+function normalizeAnswer(answer) {
+
+    return answer
+        .trim()
+        .toLowerCase()
+        .replace(/\s+/g, " ");
+
+}
+
+
+function checkAnswers() {
+
+    let answered = 0;
+    let correct = 0;
+    let incorrect = 0;
+    let unanswered = 0;
+
+    let details = "";
+
+    for (let i = 1; i <= 10; i++) {
+
+        const input = document.getElementById("q" + i);
+
+        const userAnswer = normalizeAnswer(input.value);
+
+        const correctAnswer = normalizeAnswer(correctAnswers[i]);
+
+        // Remove previous colors
+        input.classList.remove("correct", "wrong");
+
+        // Remove previous feedback
+        const oldResult = document.getElementById("result-q" + i);
+
+        if (oldResult) {
+            oldResult.remove();
+        }
+
+        const resultText = document.createElement("div");
+
+        resultText.id = "result-q" + i;
+
+        resultText.className = "answer-result";
+
+
+        // EMPTY ANSWER
+        if (userAnswer === "") {
+
+            unanswered++;
+
+            resultText.classList.add("empty-text");
+
+            resultText.textContent =
+                "○ Not answered | Correct answer: " +
+                correctAnswers[i];
+
+            details += `
+                <p>
+                    <b>Question ${i}:</b>
+                    <span style="color:#d97706">
+                        ○ Not answered
+                    </span>
+                    <br>
+                    Correct answer:
+                    <b>${correctAnswers[i]}</b>
+                </p>
+            `;
+
+        }
+
+
+        // CORRECT ANSWER
+        else if (userAnswer === correctAnswer) {
+
+            answered++;
+            correct++;
+
+            input.classList.add("correct");
+
+            resultText.classList.add("correct-text");
+
+            resultText.textContent = "✓ Correct!";
+
+            details += `
+                <p>
+                    <b>Question ${i}:</b>
+                    <span style="color:green">
+                        ✓ Correct
+                    </span>
+                    <br>
+                    Your answer: <b>${input.value}</b>
+                </p>
+            `;
+
+        }
+
+
+        // INCORRECT ANSWER
+        else {
+
+            answered++;
+            incorrect++;
+
+            input.classList.add("wrong");
+
+            resultText.classList.add("wrong-text");
+
+            resultText.textContent =
+                "✗ Incorrect | Correct answer: " +
+                correctAnswers[i];
+
+            details += `
+                <p>
+                    <b>Question ${i}:</b>
+                    <span style="color:red">
+                        ✗ Incorrect
+                    </span>
+                    <br>
+                    Your answer: <b>${input.value}</b>
+                    <br>
+                    Correct answer:
+                    <b style="color:green">
+                        ${correctAnswers[i]}
+                    </b>
+                </p>
+            `;
+
+        }
+
+
+        // Show result below input
+        input.insertAdjacentElement("afterend", resultText);
+
+    }
+
+
+    // =================================
+    // FINAL RESULT
+    // =================================
+
+    const result = document.getElementById("result");
+
+    result.style.display = "block";
+
+    result.innerHTML = `
+
+        <h3>📊 TEST RESULT</h3>
+
+        <div class="score-number">
+            ${correct}/10
+        </div>
+
+        <p style="color:green">
+            ✓ Correct answers: ${correct}
+        </p>
+
+        <p style="color:red">
+            ✗ Incorrect answers: ${incorrect}
+        </p>
+
+        <p style="color:#d97706">
+            ○ Not answered: ${unanswered}
+        </p>
+
+        <p>
+            Answered: ${answered}/10
+        </p>
+
+        <div class="result-details">
+
+            <h3>📝 QUESTION ANALYSIS</h3>
+
+            ${details}
+
+        </div>
+
+    `;
+
+    // Show result
+    result.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest"
+    });
+
+}
+
+
+// =================================
+// CLEAR FUNCTION
+// =================================
+
+function clearAnswers() {
+
+    for (let i = 1; i <= 10; i++) {
+
+        const input = document.getElementById("q" + i);
+
+        input.value = "";
+
+        input.classList.remove("correct", "wrong");
+
+        const oldResult = document.getElementById("result-q" + i);
+
+        if (oldResult) {
+            oldResult.remove();
+        }
+
+    }
+
+    const result = document.getElementById("result");
+
+    result.innerHTML = "";
+
+    result.style.display = "none";
+
+}
+
+</script>
+
+</body>
+</html>
