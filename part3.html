@@ -1,0 +1,851 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdukhamidov Shoxruxbek | IELTS Listening</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    background: #eeeeee;
+    color: #111;
+    font-family: Arial, sans-serif;
+}
+
+.brand {
+    max-width: 1400px;
+    margin: 0 auto 18px;
+    background: #172b4d;
+    color: white;
+    padding: 18px 25px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    background: white;
+    color: #172b4d;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.brand-name {
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.brand-subtitle {
+    font-size: 12px;
+    color: #cbd5e1;
+    margin-top: 5px;
+}
+
+.paper {
+    background: white;
+    max-width: 1400px;
+    min-height: 750px;
+    margin: auto;
+    padding: 35px 45px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.audio-box {
+    background: #f2f5f9;
+    border: 1px solid #d5dce5;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 30px;
+}
+
+.audio-title {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #172b4d;
+}
+
+.audio-box audio {
+    width: 100%;
+}
+
+.top-heading {
+    display: flex;
+    gap: 45px;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.instructions {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-size: 19px;
+    font-weight: bold;
+    font-family: Georgia, serif;
+    margin: 25px 0 15px;
+    border-bottom: 1px solid #aaa;
+    padding-bottom: 10px;
+}
+
+.question-box {
+    border: 2px solid #999;
+    padding: 20px 25px;
+    margin-bottom: 25px;
+}
+
+.question {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.question:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.question-title {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.option {
+    display: block;
+    font-size: 15px;
+    margin: 10px 0;
+    padding: 8px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    line-height: 1.5;
+}
+
+.option:hover {
+    background: #f2f5f9;
+}
+
+.option input {
+    margin-right: 9px;
+    cursor: pointer;
+}
+
+.option.correct-option {
+    background: #f0fff4;
+    color: green;
+}
+
+.option.wrong-option {
+    background: #fff5f5;
+    color: red;
+}
+
+.answer-result {
+    display: block;
+    width: 100%;
+    font-size: 13px;
+    margin-top: 8px;
+    line-height: 1.6;
+}
+
+.correct-text {
+    color: #16803c;
+    font-weight: bold;
+}
+
+.wrong-text {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+.empty-text {
+    color: #d97706;
+    font-weight: bold;
+}
+
+.answer-box {
+    background: #f7f9fc;
+    border: 1px solid #ddd;
+    padding: 18px;
+    border-radius: 7px;
+    margin: 15px 0;
+}
+
+.answer-box h3 {
+    color: #172b4d;
+    margin-top: 0;
+}
+
+.word-bank {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.word {
+    padding: 10px;
+    background: #eaf0f7;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.flow-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 17px 0;
+    line-height: 1.7;
+}
+
+.flow-input {
+    width: 75px;
+    padding: 8px;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.flow-input.correct {
+    border: 2px solid green;
+    background: #f0fff4;
+}
+
+.flow-input.wrong {
+    border: 2px solid red;
+    background: #fff5f5;
+}
+
+.button-area {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 11px 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    border-radius: 5px;
+}
+
+.submit-btn {
+    background: #2377bd;
+    color: white;
+}
+
+.submit-btn:hover {
+    background: #155b96;
+}
+
+.clear-btn {
+    background: #ddd;
+    color: #111;
+}
+
+.result {
+    margin-top: 20px;
+    padding: 18px;
+    border-radius: 7px;
+    background: #f1f5f9;
+    font-size: 16px;
+    line-height: 1.7;
+    display: none;
+}
+
+.result-details {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background: white;
+}
+
+.result-details p {
+    margin: 12px 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.score-number {
+    font-size: 28px;
+    font-weight: bold;
+    color: #172b4d;
+}
+
+@media(max-width: 850px) {
+    body {
+        padding: 10px;
+    }
+
+    .paper {
+        padding: 20px 15px;
+    }
+
+    .top-heading {
+        font-size: 17px;
+        gap: 20px;
+    }
+
+    .question-box {
+        padding: 15px;
+    }
+
+    .brand-name {
+        font-size: 16px;
+    }
+
+    .word-bank {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 450px) {
+    .brand-name {
+        font-size: 14px;
+    }
+
+    .word-bank {
+        grid-template-columns: 1fr;
+    }
+
+    .button-area button {
+        padding: 11px 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="brand">
+    <div class="logo">AS</div>
+    <div>
+        <div class="brand-name">ABDUKHAMIDOV SHOXRUXBEK</div>
+        <div class="brand-subtitle">IELTS LISTENING PRACTICE</div>
+    </div>
+</div>
+
+<div class="paper">
+
+    <div class="audio-box">
+        <div class="audio-title">
+            🎧 IELTS Listening - Section 3
+        </div>
+
+        <audio controls preload="metadata">
+            <source src="test10.wav" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+    </div>
+
+    <div class="top-heading">
+        <span>SECTION 3</span>
+        <span><i>Questions 21-30</i></span>
+    </div>
+
+    <div class="instructions">
+        Questions 21-26<br>
+        Complete the flow-chart below.<br>
+        Choose SIX answers from the box and write the correct letter, A-I.
+        <br><br>
+        Questions 27-30<br>
+        Choose the correct letter, A, B or C.
+    </div>
+
+    <div class="section-title">
+        Questions 21-26: Flow Chart Completion
+    </div>
+
+    <div class="question-box">
+
+        <div class="answer-box">
+            <h3>Choose from the box</h3>
+
+            <div class="word-bank">
+                <div class="word">A. lifestyle changes</div>
+                <div class="word">B. famous people</div>
+                <div class="word">C. scientific findings</div>
+                <div class="word">D. industrial processes</div>
+                <div class="word">E. poor diet</div>
+                <div class="word">F. effective packaging</div>
+                <div class="word">G. toxic substances</div>
+                <div class="word">H. processed foods</div>
+                <div class="word">I. alarming images</div>
+            </div>
+        </div>
+
+        <h3>History of vitamin supplements</h3>
+
+        <div class="flow-item">
+            <b>Prior to 1900s:</b>
+            physical weakness is thought to be caused by
+            <input class="flow-input" id="q21" maxlength="1">
+            <span>21</span>
+        </div>
+
+        <div style="text-align:center;font-size:24px;">↓</div>
+
+        <div class="flow-item">
+            <b>Early 1900s:</b>
+            research shows a link between
+            <input class="flow-input" id="q22" maxlength="1">
+            <span>22</span>
+            and sickness
+        </div>
+
+        <div style="text-align:center;font-size:24px;">↓</div>
+
+        <div class="flow-item">
+            <b>1930s:</b>
+            governments become concerned about the popularity of
+            <input class="flow-input" id="q23" maxlength="1">
+            <span>23</span>
+        </div>
+
+        <div style="text-align:center;font-size:24px;">↓</div>
+
+        <div class="flow-item">
+            <b>1940s:</b>
+            <input class="flow-input" id="q24" maxlength="1">
+            <span>24</span>
+            convince housewives to buy vitamin supplements
+        </div>
+
+        <div style="text-align:center;font-size:24px;">↓</div>
+
+        <div class="flow-item">
+            <b>1950s:</b>
+            <input class="flow-input" id="q25" maxlength="1">
+            <span>25</span>
+            make vitamin supplements more accessible to consumers
+        </div>
+
+        <div style="text-align:center;font-size:24px;">↓</div>
+
+        <div class="flow-item">
+            <b>1960s to present day:</b>
+            vitamin supplement sales continue to rise because of
+            <input class="flow-input" id="q26" maxlength="1">
+            <span>26</span>
+        </div>
+
+    </div>
+
+    <div class="section-title">
+        Questions 27-30: Multiple Choice
+    </div>
+
+    <div class="question-box">
+
+        <div class="question" id="question27">
+            <div class="question-title">
+                27. Lucy believes that more Australians are taking vitamin supplements because they:
+            </div>
+
+            <label class="option">
+                <input type="radio" name="q27" value="A">
+                A. want to have control of their own health.
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q27" value="B">
+                B. are advised to by local health authorities.
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q27" value="C">
+                C. have benefitted from competition amongst manufacturers.
+            </label>
+        </div>
+
+        <div class="question" id="question28">
+            <div class="question-title">
+                28. Lucy is concerned that the US vitamin supplements industry is not required to:
+            </div>
+
+            <label class="option">
+                <input type="radio" name="q28" value="A">
+                A. follow the guidelines produced by a government agency.
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q28" value="B">
+                B. list all the possible side effects of taking vitamins.
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q28" value="C">
+                C. provide evidence that their products are effective.
+            </label>
+        </div>
+
+        <div class="question" id="question29">
+            <div class="question-title">
+                29. When discussing the Danish experiment, Lucy and Sam conclude that vitamin supplements:
+            </div>
+
+            <label class="option">
+                <input type="radio" name="q29" value="A">
+                A. are best used for preventing minor illnesses.
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q29" value="B">
+                B. are not fully understood by researchers.
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q29" value="C">
+                C. are harmful if taken in large amounts.
+            </label>
+        </div>
+
+        <div class="question" id="question30">
+            <div class="question-title">
+                30. Lucy and Sam agree that stricter regulation of the vitamin supplement industry:
+            </div>
+
+            <label class="option">
+                <input type="radio" name="q30" value="A">
+                A. would only lead to a slight decrease in sales.
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q30" value="B">
+                B. might be necessary for some types of vitamin.
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q30" value="C">
+                C. may not be welcomed by all consumers.
+            </label>
+        </div>
+
+    </div>
+
+    <div class="button-area">
+        <button class="submit-btn" onclick="submitTest()">
+            Submit Test ✓
+        </button>
+
+        <button class="clear-btn" onclick="clearAnswers()">
+            Clear
+        </button>
+    </div>
+
+    <div class="result" id="result"></div>
+
+</div>
+
+<script>
+
+// =================================
+// CORRECT ANSWERS
+// Enter the verified answer key here.
+// =================================
+
+const correctAnswers = {
+    21: "G",
+    22: "E",
+    23: "H",
+    24: "I",
+    25: "D",
+    26: "B",
+
+    27: "A",
+    28: "C",
+    29: "B",
+    30: "C"
+};
+
+// =================================
+// NORMALIZE
+// =================================
+
+function normalizeAnswer(answer) {
+    return String(answer || "")
+        .trim()
+        .toUpperCase();
+}
+
+// =================================
+// GET ANSWER
+// =================================
+
+function getUserAnswer(number) {
+
+    if (number <= 26) {
+        return document.getElementById("q" + number).value;
+    }
+
+    const selected = document.querySelector(
+        'input[name="q' + number + '"]:checked'
+    );
+
+    return selected ? selected.value : "";
+}
+
+// =================================
+// SUBMIT CONFIRMATION
+// =================================
+
+function submitTest() {
+
+    const confirmation = confirm(
+        "Do you want to finish the test and check your answers?"
+    );
+
+    if (confirmation) {
+        checkAnswers();
+    }
+}
+
+// =================================
+// CHECK ANSWERS
+// =================================
+
+function checkAnswers() {
+
+    let correct = 0;
+    let incorrect = 0;
+    let unanswered = 0;
+    let details = "";
+
+    for (let i = 21; i <= 30; i++) {
+
+        const userAnswer = normalizeAnswer(getUserAnswer(i));
+        const correctAnswer = correctAnswers[i];
+
+        const question = i >= 27
+            ? document.getElementById("question" + i)
+            : document.getElementById("q" + i).parentElement;
+
+        question.querySelectorAll(".answer-result").forEach(el => {
+            el.remove();
+        });
+
+        question.querySelectorAll(".correct-option, .wrong-option")
+            .forEach(el => {
+                el.classList.remove("correct-option", "wrong-option");
+            });
+
+        const input = i <= 26
+            ? document.getElementById("q" + i)
+            : null;
+
+        if (input) {
+            input.classList.remove("correct", "wrong");
+        }
+
+        const feedback = document.createElement("div");
+        feedback.className = "answer-result";
+
+        // If answer key has not been entered
+        if (correctAnswer === null) {
+
+            feedback.classList.add("empty-text");
+            feedback.textContent =
+                "Answer key has not been entered yet.";
+
+            question.appendChild(feedback);
+
+            continue;
+        }
+
+        const validAnswers = Array.isArray(correctAnswer)
+            ? correctAnswer.map(normalizeAnswer)
+            : [normalizeAnswer(correctAnswer)];
+
+        const isCorrect = validAnswers.includes(userAnswer);
+
+        if (userAnswer === "") {
+
+            unanswered++;
+
+            feedback.classList.add("empty-text");
+            feedback.textContent =
+                "○ Not answered | Correct answer: " +
+                validAnswers.join(" / ");
+
+        } else if (isCorrect) {
+
+            correct++;
+
+            feedback.classList.add("correct-text");
+            feedback.textContent = "✓ Correct!";
+
+            if (input) {
+                input.classList.add("correct");
+            }
+
+        } else {
+
+            incorrect++;
+
+            feedback.classList.add("wrong-text");
+            feedback.textContent =
+                "✗ Incorrect | Correct answer: " +
+                validAnswers.join(" / ");
+
+            if (input) {
+                input.classList.add("wrong");
+            }
+        }
+
+        // Highlight correct and incorrect radio options
+        if (i >= 27) {
+
+            question.querySelectorAll(".option").forEach(label => {
+
+                const radio = label.querySelector("input");
+                const optionValue = normalizeAnswer(radio.value);
+
+                if (validAnswers.includes(optionValue)) {
+                    label.classList.add("correct-option");
+                }
+
+                if (
+                    radio.checked &&
+                    !validAnswers.includes(optionValue)
+                ) {
+                    label.classList.add("wrong-option");
+                }
+            });
+        }
+
+        const status = userAnswer === ""
+            ? "Not answered"
+            : isCorrect ? "Correct" : "Incorrect";
+
+        details += `
+            <p>
+                <b>Question ${i}:</b> ${status}<br>
+                Your answer: <b>${userAnswer || "—"}</b><br>
+                Correct answer:
+                <b style="color:green">
+                    ${validAnswers.join(" / ")}
+                </b>
+            </p>
+        `;
+
+        question.appendChild(feedback);
+    }
+
+    const result = document.getElementById("result");
+
+    const percentage = Math.round(correct / 10 * 100);
+
+    result.style.display = "block";
+
+    result.innerHTML = `
+        <h3>📊 TEST RESULT</h3>
+
+        <div class="score-number">
+            ${correct}/10
+        </div>
+
+        <p style="color:green">
+            ✓ Correct answers: ${correct}
+        </p>
+
+        <p style="color:red">
+            ✗ Incorrect answers: ${incorrect}
+        </p>
+
+        <p style="color:#d97706">
+            ○ Not answered: ${unanswered}
+        </p>
+
+        <p>
+            Percentage: ${percentage}%
+        </p>
+
+        <div class="result-details">
+            <h3>📝 QUESTION ANALYSIS</h3>
+            ${details}
+        </div>
+    `;
+
+    result.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest"
+    });
+}
+
+// =================================
+// CLEAR ANSWERS
+// =================================
+
+function clearAnswers() {
+
+    if (!confirm("Are you sure you want to clear all answers?")) {
+        return;
+    }
+
+    for (let i = 21; i <= 30; i++) {
+
+        const input = document.getElementById("q" + i);
+
+        if (input) {
+            input.value = "";
+            input.classList.remove("correct", "wrong");
+        }
+
+        document.querySelectorAll(
+            'input[name="q' + i + '"]'
+        ).forEach(radio => {
+            radio.checked = false;
+        });
+    }
+
+    document.querySelectorAll(".answer-result").forEach(el => {
+        el.remove();
+    });
+
+    document.querySelectorAll(".correct-option, .wrong-option")
+        .forEach(el => {
+            el.classList.remove("correct-option", "wrong-option");
+        });
+
+    const result = document.getElementById("result");
+
+    result.innerHTML = "";
+    result.style.display = "none";
+}
+
+</script>
+
+</body>
+</html>
