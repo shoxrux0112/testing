@@ -1,0 +1,1191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdukhamidov Shoxruxbek | IELTS Reading</title>
+
+<style>
+:root {
+    --bg: #edf2f8;
+    --panel: #ffffff;
+    --text: #172b4d;
+    --muted: #64748b;
+    --border: #d9e2ef;
+    --accent: #1766cc;
+    --highlight: #ffe66d;
+    --correct-bg: #e7f8ed;
+    --wrong-bg: #fdeaea;
+}
+
+body.dark {
+    --bg: #101827;
+    --panel: #1c293b;
+    --text: #e8eef8;
+    --muted: #a8b5c8;
+    --border: #35445a;
+    --accent: #69a7ff;
+    --highlight: #806b1b;
+    --correct-bg: #173b2a;
+    --wrong-bg: #482323;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    transition: background .2s, color .2s;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: linear-gradient(110deg, #071a3b, #123d75);
+    color: white;
+    padding: 13px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 12px #0002;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    font-size: 30px;
+}
+
+.brand-name {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.brand-subtitle {
+    font-size: 12px;
+    opacity: .8;
+    margin-top: 4px;
+}
+
+.header-right {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.timer {
+    background: #ffffff20;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    min-width: 80px;
+    text-align: center;
+}
+
+.timer.warning {
+    background: #c62828;
+}
+
+button {
+    border: none;
+    padding: 10px 15px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+button:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+.submit-top {
+    background: #168447;
+    color: white;
+}
+
+.theme-button {
+    background: #ffffff20;
+    color: white;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    padding: 18px;
+    max-width: 1700px;
+    margin: auto;
+    align-items: start;
+}
+
+.panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 23px;
+    min-width: 0;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+.passage {
+    line-height: 1.85;
+    font-size: 16px;
+}
+
+.instruction {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    padding: 13px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.passage-title {
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    line-height: 1.4;
+}
+
+.passage p {
+    margin-bottom: 18px;
+}
+
+.passage-tools {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.tool-button {
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+.highlighted {
+    background: var(--highlight);
+    color: #171717;
+    border-radius: 3px;
+    padding: 1px 2px;
+}
+
+.question-heading,
+.section-title {
+    font-size: 19px;
+    font-weight: bold;
+    margin: 8px 0 13px;
+}
+
+.question-instruction {
+    color: var(--muted);
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.matching-list {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    padding: 14px;
+    border-radius: 8px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.question {
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 14px;
+    margin: 12px 0;
+    scroll-margin-top: 100px;
+    transition: .2s;
+}
+
+.question.correct {
+    border-color: #20a45a;
+    background: var(--correct-bg);
+}
+
+.question.wrong {
+    border-color: #dc4545;
+    background: var(--wrong-bg);
+}
+
+.question-number {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.question select {
+    padding: 9px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--panel);
+    color: var(--text);
+    min-width: 100px;
+    margin-top: 8px;
+}
+
+.options {
+    display: grid;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.option {
+    display: flex;
+    gap: 9px;
+    align-items: flex-start;
+    line-height: 1.5;
+    cursor: pointer;
+}
+
+.option input {
+    margin-top: 4px;
+}
+
+.feedback {
+    margin-top: 12px;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.correct-text {
+    color: #168447;
+    font-weight: bold;
+}
+
+.wrong-text {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+.evidence-box {
+    margin-top: 10px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.evidence-title {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.evidence-text {
+    color: var(--muted);
+    font-style: italic;
+}
+
+.explanation {
+    margin-top: 10px;
+}
+
+.navigation {
+    position: sticky;
+    top: 83px;
+    z-index: 50;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.navigation-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.nav-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+}
+
+.nav-item {
+    padding: 9px 3px;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+.nav-item.answered {
+    background: #dcecff;
+    color: #1454a0;
+    border-color: #8bb8ef;
+}
+
+.nav-item.correct-nav {
+    background: #c9f2d8;
+    color: #126b37;
+    border-color: #62bd82;
+}
+
+.nav-item.wrong-nav {
+    background: #ffd5d5;
+    color: #a51e1e;
+    border-color: #e68b8b;
+}
+
+.nav-item.current {
+    outline: 2px solid var(--accent);
+}
+
+.bottom-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 22px;
+}
+
+.submit-button {
+    background: #1766cc;
+    color: white;
+}
+
+.reset-button {
+    background: #d9e0e9;
+    color: #172b4d;
+}
+
+.review-button {
+    background: #7546b8;
+    color: white;
+}
+
+#result {
+    display: none;
+    margin-top: 22px;
+    padding: 20px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.result-score {
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--accent);
+    margin: 10px 0;
+}
+
+.progress {
+    height: 12px;
+    border-radius: 20px;
+    background: var(--border);
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0;
+    background: #168447;
+    transition: width .4s;
+}
+
+.save-status {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.review-hidden {
+    display: none;
+}
+
+@media(max-width: 850px) {
+    .main {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+
+    .panel {
+        padding: 16px;
+    }
+
+    header {
+        padding: 10px;
+    }
+
+    .brand-name {
+        font-size: 15px;
+    }
+
+    .navigation {
+        top: 105px;
+    }
+}
+
+@media(max-width: 480px) {
+    .brand-icon {
+        font-size: 24px;
+    }
+
+    .brand-name {
+        font-size: 13px;
+    }
+
+    .timer {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    button {
+        padding: 9px 10px;
+        font-size: 12px;
+    }
+
+    .nav-grid {
+        grid-template-columns: repeat(7, 1fr);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        <div class="brand-icon">📖</div>
+        <div>
+            <div class="brand-name">Abdukhamidov Shoxruxbek</div>
+            <div class="brand-subtitle">IELTS Reading Practice — Passage 3</div>
+        </div>
+    </div>
+
+    <div class="header-right">
+        <div class="timer" id="timer">20:00</div>
+        <button class="theme-button" onclick="toggleTheme()" id="themeButton">🌙 Dark</button>
+        <button class="submit-top" id="topSubmit" onclick="submitTest()">✓ Submit Test</button>
+    </div>
+</header>
+
+<div class="main">
+
+    <!-- PASSAGE PANEL -->
+    <div class="panel passage">
+
+        <div class="instruction">
+            <b>Reading Passage 3</b><br>
+            You should spend about 20 minutes on Questions 27–40,
+            which are based on Reading Passage 3 below.
+        </div>
+
+        <div class="passage-tools">
+            <button class="tool-button" onclick="highlightSelection()">🖍 Highlight selected text</button>
+            <button class="tool-button" onclick="removeHighlights()">Clear highlights</button>
+            <button class="tool-button" onclick="changeFont(1)">A+</button>
+            <button class="tool-button" onclick="changeFont(-1)">A-</button>
+        </div>
+
+        <div id="passageContent">
+
+            <div class="passage-title">The future of cities</div>
+
+            <p>
+        The World Health Organisation has produced a report predicting that 9.8 billion of us will be living on this planet by 2050. Of that number, 72% will be living in urban areas – a higher proportion than ever before. Presented with this information, governments have a duty to consider how best to meet the needs of city residents, and not just for the short-term. Certain problems associated with urban living have been highlighted by research company Richmond-Carver in its latest global survey. At the top of the list of survey respondents’ concerns is the fact that competition amongst tenants for rental properties has driven the median price up – so much so people need to hold down two or more jobs to meet all their expenses. Another issue the survey highlighted is the difficulty commuters face. Overcrowding means that seats are often not available on long journeys, but more significant is that schedules are unreliable. Many studies have shown the effect that has on a country’s productivity. Interestingly, certain problems seem more common in some cities than others: respondents from increasingly crowded European cities, including Manchester and Barcelona, commented on how their quality of life was affected by loud machinery, other people’s music and car alarms. Something the survey failed to ask about was the value people placed on having access to nature in urban neighborhoods. However, some countries are already moving forward. Singapore is a prime example; its rooftop gardens make the city a far more desirable place to live. It is the Singaporean government that is behind this push for sustainable living.
+    </p>
+
+    <p>
+        Perhaps some clearer government direction would benefit other cities. Take New York City, a place where I frequently meet up with other researchers in my field. Luckily for me, I am driven from the airport to the research centre, so do not need to navigate the freeways and constant congestion. Admittedly my experience of the urban lifestyle here is limited to the hotels I stay in, and the blocks within a three-kilometre walk. But whenever I leave my room in search of an outlet providing fruit or anything with nutritional value, none can be found. It seems ridiculous that this should be the case. New York has made great advances in redeveloping its museums and arts centres, but authorities must recognize that people’s basic needs must be met first.
+    </p>
+
+    <p>
+        Sometimes these basic needs are misunderstood. In some urban areas, new residential developments are provided with security features such as massive metal fences and multiple gates in the belief that these will make residents safer. There is little evidence such steps make a difference in this way, but we do know they make residents feel reluctant to go outside and walk around their neighbourhood. Instead they are more likely to remain inactive indoors. Grassy areas inside fenced developments are hardly used by householders and tenants either. All this adds up to a feeling of being cut off from others.
+    </p>
+
+    <p>
+        So where are planners and developers going wrong? Inviting a group of locals to attend a consultation event is the conventional method for discovering what a community might want. The issue here is that it often attracts the same few voices with the same few wishes. But the internet now makes it possible for others to contribute. A community website can be a place where local people propose ideas for making their neighbourhood a better place to live. Developers that pay attention to these ideas can get a clearer picture of the things residents actually want and reduce the risk of throwing away money on things they don’t.
+    </p>
+
+    <p>
+        An example of a project that truly meets the needs of residents is Container City – a development in London’s Docklands area. Constructed from metal containers once used to transport cargo on ships, it is a five-storey architectural masterpiece. The containers have been turned into sunny work studios, and despite their limited size, some come with a bed, shower and kitchen unit. Smart planning and skillful construction mean they take up very little room. Furniture and fittings are made from recycled products. Other countries have their own versions of Container City – Amsterdam and Copenhagen have created container dormitories to house students – but the Docklands site shows how work and living areas can effectively be combined. The units are ideal for young entrepreneurs hoping to establish a business while keeping costs down.
+    </p>
+
+    <p>
+        Successful development is taking place in many urban areas around the world, and city planners have a duty to see for themselves the transforming effect this can have on residents’ lives. There is no better way to do this than to visit these places in person. These might be neighbourhoods constructed for the first time, or developers might have transformed what was already there. In either case, the idea of cars determining urban planning, and indeed the whole concept of private car ownership, is now outdated and must be abandoned. Instead, the layout of an area under development must make it easier for people to meet up in pedestrianized zones and community spaces. At the heart of the development should be a cultural area, providing venues for art, music and street theatre. Such activities bring communities together, and do far more for positive relations than a new mall or shopping precinct. For this reason, these kinds of performance spaces should be prioritized. Finally, planners and developers must be obliged to create, within the same neighbourhood, different types of homes for wealthy professionals, for families, for the elderly and for young people just starting out. This kind of mix is essential to ensure people can buy a home in an area convenient for work, and for a community to stay alive.
+    </p>
+
+        </div>
+    </div>
+
+    <!-- QUESTIONS PANEL -->
+    <div class="panel questions">
+
+        <div class="navigation">
+            <div class="navigation-title">Question Navigation — 27–40</div>
+            <div class="nav-grid" id="navGrid"></div>
+            <div class="save-status" id="saveStatus">Answers are saved automatically.</div>
+        </div>
+
+        <div class="question-heading">Questions 27–31</div>
+
+        <div class="question-instruction">
+            Complete the summary using the list of words, A–H, below.
+            Choose the correct letter for each answer.
+        </div>
+
+        <div class="matching-list">
+            A. noise pollution<br>
+            B. recycling facilities<br>
+            C. green areas<br>
+            D. employment opportunities<br>
+            E. population growth<br>
+            F. affordable housing<br>
+            G. antisocial behaviour<br>
+            H. public transport
+        </div>
+
+        <div id="summaryQuestions"></div>
+
+        <div class="section-title">Questions 32–35</div>
+
+        <div class="question-instruction">
+            Choose the correct letter, A, B, C or D.
+        </div>
+
+        <div id="mcqQuestions"></div>
+
+        <div class="section-title">Questions 36–40</div>
+
+        <div class="question-instruction">
+            Do the following statements agree with the claims of the writer?
+
+            <br><br>
+            <b>YES</b> — if the statement agrees with the claims of the writer.<br>
+            <b>NO</b> — if the statement contradicts the claims of the writer.<br>
+            <b>NOT GIVEN</b> — if it is impossible to say what the writer thinks.
+        </div>
+
+        <div id="yesNoQuestions"></div>
+
+        <div class="bottom-actions">
+            <button class="submit-button" id="bottomSubmit" onclick="submitTest()">✓ Submit Answers</button>
+            <button class="review-button" id="reviewButton" onclick="toggleReview()" style="display:none">📋 Review Mode</button>
+            <button class="reset-button" onclick="resetTest()">↻ Try Again</button>
+        </div>
+
+        <div id="result">
+            <h2>Test Result</h2>
+            <div class="result-score" id="score"></div>
+            <div class="progress">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <p id="percentage"></p>
+            <p id="answered"></p>
+            <p id="resultMessage"></p>
+            <p id="reviewSummary"></p>
+        </div>
+
+    </div>
+</div>
+
+<script>
+const STORAGE_KEY = "shoxruxbek_reading_passage3_answers";
+const THEME_KEY = "shoxruxbek_reading_theme";
+
+let submitted = false;
+let reviewMode = false;
+let totalSeconds = 20 * 60;
+let timerInterval;
+let fontSize = 16;
+
+const summaryQuestions = [
+    { number: 27, text: "The first gap in the summary. Insert the correct word." },
+    { number: 28, text: "The second gap in the summary. Insert the correct word." },
+    { number: 29, text: "The third gap in the summary. Insert the correct word." },
+    { number: 30, text: "The fourth gap in the summary. Insert the correct word." },
+    { number: 31, text: "The fifth gap in the summary. Insert the correct word." }
+];
+
+const mcqQuestions = [
+    {
+        number: 32,
+        text: "What does the passage say about New York?",
+        options: {
+            A: "Healthy food cannot easily be obtained",
+            B: "Residents have too many public parks",
+            C: "Transport is free for all residents",
+            D: "Housing is available to everyone"
+        }
+    },
+    {
+        number: 33,
+        text: "What is the effect of security features mentioned in the passage?",
+        options: {
+            A: "They improve public transport",
+            B: "They increase housing availability",
+            C: "They discourage outdoor exercise",
+            D: "They create more green spaces"
+        }
+    },
+    {
+        number: 34,
+        text: "What problem can occur during consultation processes?",
+        options: {
+            A: "Residents are always consulted",
+            B: "Planning takes place too quickly",
+            C: "Community websites are unavailable",
+            D: "Opinions come from a narrow range of people"
+        }
+    },
+    {
+        number: 35,
+        text: "What does Container City demonstrate?",
+        options: {
+            A: "The need to build more roads",
+            B: "The importance of clever design in small spaces",
+            C: "The decline of cultural venues",
+            D: "The disadvantages of recycling"
+        }
+    }
+];
+
+const yesNoQuestions = [
+    { number: 36, text: "Statement 36 — insert the original statement from your test." },
+    { number: 37, text: "Statement 37 — insert the original statement from your test." },
+    { number: 38, text: "Statement 38 — insert the original statement from your test." },
+    { number: 39, text: "Statement 39 — insert the original statement from your test." },
+    { number: 40, text: "Statement 40 — insert the original statement from your test." }
+];
+
+// ANSWER KEY PROVIDED BY USER
+const correctAnswers = {
+    27: {
+        answers: ["E"],
+        display: "E — population growth",
+        evidence: "The passage discusses the growth of city populations.",
+        explanation: "Population growth — shahar aholisi sonining ko‘payishi."
+    },
+    28: {
+        answers: ["F"],
+        display: "F — affordable housing",
+        evidence: "The passage identifies housing affordability as an urban challenge.",
+        explanation: "Affordable housing — aholining hamyonbop uy-joyga ega bo‘lishi."
+    },
+    29: {
+        answers: ["H"],
+        display: "H — public transport",
+        evidence: "The passage mentions unreliable public transport.",
+        explanation: "Public transport — jamoat transporti."
+    },
+    30: {
+        answers: ["A"],
+        display: "A — noise pollution",
+        evidence: "The passage identifies noise pollution as a problem in cities.",
+        explanation: "Noise pollution — shovqin ifloslanishi."
+    },
+    31: {
+        answers: ["C"],
+        display: "C — green areas",
+        evidence: "The passage discusses the importance of green spaces.",
+        explanation: "Green areas — yashil hududlar va bog‘lar."
+    },
+    32: {
+        answers: ["A"],
+        display: "A — Healthy food cannot easily be obtained",
+        evidence: "The passage refers to limited access to healthy food in New York.",
+        explanation: "New York misolida sog‘lom oziq-ovqatga yetishish qiyinligi aytiladi."
+    },
+    33: {
+        answers: ["C"],
+        display: "C — They discourage outdoor exercise",
+        evidence: "The passage says security fences discourage outdoor activity.",
+        explanation: "Xavfsizlik to‘siqlari odamlarning tashqarida faol bo‘lishiga to‘sqinlik qilishi mumkin."
+    },
+    34: {
+        answers: ["D"],
+        display: "D — Opinions come from a narrow range of people",
+        evidence: "The passage says consultation may rely on the same few voices.",
+        explanation: "Maslahatlashuv jarayonida faqat oz sonli odamlarning fikri hisobga olinishi muammosi."
+    },
+    35: {
+        answers: ["B"],
+        display: "B — The importance of clever design in small spaces",
+        evidence: "Container City uses reused shipping containers as studios and living units.",
+        explanation: "Container City kichik yoki qayta ishlatilgan joylardan samarali foydalanish mumkinligini ko‘rsatadi."
+    },
+    36: {
+        answers: ["YES"],
+        display: "YES",
+        evidence: "The passage supports the statement.",
+        explanation: "Berilgan kalit bo‘yicha YES — fikr muallifning qarashiga mos."
+    },
+    37: {
+        answers: ["NOT GIVEN", "N/G", "NG"],
+        display: "NOT GIVEN",
+        evidence: "The passage does not provide enough information to decide.",
+        explanation: "Matnda bu fikrni tasdiqlaydigan yoki inkor qiladigan ma’lumot berilmagan."
+    },
+    38: {
+        answers: ["NO"],
+        display: "NO",
+        evidence: "The statement contradicts the information in the passage.",
+        explanation: "Berilgan kalit bo‘yicha bu fikr matndagi ma’lumotga zid."
+    },
+    39: {
+        answers: ["NO"],
+        display: "NO",
+        evidence: "The statement contradicts the information in the passage.",
+        explanation: "Berilgan kalit bo‘yicha bu fikr matndagi ma’lumotga zid."
+    },
+    40: {
+        answers: ["YES"],
+        display: "YES",
+        evidence: "The passage supports the statement.",
+        explanation: "Berilgan kalit bo‘yicha YES — fikr muallifning qarashiga mos."
+    }
+};
+
+function normalize(value) {
+    return String(value || "")
+        .trim()
+        .toUpperCase()
+        .replace(/\s+/g, " ");
+}
+
+function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+    })[char]);
+}
+
+function renderQuestions() {
+    const summaryContainer = document.getElementById("summaryQuestions");
+    const mcqContainer = document.getElementById("mcqQuestions");
+    const yesNoContainer = document.getElementById("yesNoQuestions");
+
+    summaryQuestions.forEach(q => {
+        summaryContainer.innerHTML += `
+            <div class="question" id="question${q.number}" data-q="${q.number}">
+                <div class="question-number">Question ${q.number}</div>
+                <div>${escapeHTML(q.text)}</div>
+                <select id="q${q.number}" onchange="answerChanged(${q.number})">
+                    <option value="">Choose A–H</option>
+                    ${"ABCDEFGH".split("").map(letter =>
+                        `<option value="${letter}">${letter}</option>`
+                    ).join("")}
+                </select>
+                <div class="feedback"></div>
+            </div>
+        `;
+    });
+
+    mcqQuestions.forEach(q => {
+        mcqContainer.innerHTML += `
+            <div class="question" id="question${q.number}" data-q="${q.number}">
+                <div class="question-number">Question ${q.number}</div>
+                <div>${escapeHTML(q.text)}</div>
+                <div class="options">
+                    ${Object.entries(q.options).map(([letter, text]) => `
+                        <label class="option">
+                            <input type="radio" name="q${q.number}" value="${letter}"
+                                onchange="answerChanged(${q.number})">
+                            <span><b>${letter}.</b> ${escapeHTML(text)}</span>
+                        </label>
+                    `).join("")}
+                </div>
+                <div class="feedback"></div>
+            </div>
+        `;
+    });
+
+    yesNoQuestions.forEach(q => {
+        yesNoContainer.innerHTML += `
+            <div class="question" id="question${q.number}" data-q="${q.number}">
+                <div class="question-number">Question ${q.number}</div>
+                <div>${escapeHTML(q.text)}</div>
+                <select id="q${q.number}" onchange="answerChanged(${q.number})">
+                    <option value="">Choose answer</option>
+                    <option value="YES">YES</option>
+                    <option value="NO">NO</option>
+                    <option value="NOT GIVEN">NOT GIVEN</option>
+                </select>
+                <div class="feedback"></div>
+            </div>
+        `;
+    });
+
+    renderNavigation();
+}
+
+function getAnswer(number) {
+    if (number >= 32 && number <= 35) {
+        const selected = document.querySelector(`input[name="q${number}"]:checked`);
+        return selected ? selected.value : "";
+    }
+
+    const input = document.getElementById("q" + number);
+    return input ? input.value : "";
+}
+
+function setAnswer(number, value) {
+    if (number >= 32 && number <= 35) {
+        const radio = document.querySelector(
+            `input[name="q${number}"][value="${CSS.escape(value)}"]`
+        );
+        if (radio) radio.checked = true;
+    } else {
+        const input = document.getElementById("q" + number);
+        if (input) input.value = value;
+    }
+}
+
+function renderNavigation() {
+    const grid = document.getElementById("navGrid");
+    grid.innerHTML = "";
+
+    for (let i = 27; i <= 40; i++) {
+        const button = document.createElement("button");
+        button.className = "nav-item";
+        button.id = "nav" + i;
+        button.textContent = i;
+        button.onclick = () => {
+            document.getElementById("question" + i).scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+        };
+        grid.appendChild(button);
+    }
+
+    updateNavigation();
+}
+
+function updateNavigation() {
+    for (let i = 27; i <= 40; i++) {
+        const button = document.getElementById("nav" + i);
+        if (!button) continue;
+
+        button.classList.remove("answered", "correct-nav", "wrong-nav");
+
+        if (submitted) {
+            const question = document.getElementById("question" + i);
+            button.classList.add(
+                question.classList.contains("correct") ? "correct-nav" : "wrong-nav"
+            );
+        } else if (getAnswer(i) !== "") {
+            button.classList.add("answered");
+        }
+    }
+}
+
+function answerChanged(number) {
+    if (submitted) return;
+    saveAnswers();
+    updateNavigation();
+}
+
+function saveAnswers() {
+    if (submitted) return;
+
+    const answers = {};
+
+    for (let i = 27; i <= 40; i++) {
+        answers[i] = getAnswer(i);
+    }
+
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(answers));
+
+    document.getElementById("saveStatus").textContent =
+        "✓ Answers saved automatically";
+}
+
+function loadAnswers() {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (!saved) return;
+
+    try {
+        const answers = JSON.parse(saved);
+
+        for (let i = 27; i <= 40; i++) {
+            if (answers[i]) setAnswer(i, answers[i]);
+        }
+
+        document.getElementById("saveStatus").textContent =
+            "✓ Your previous answers have been restored";
+    } catch (error) {
+        console.error("Could not restore saved answers:", error);
+    }
+}
+
+// TEXT HIGHLIGHT
+function highlightSelection() {
+    const selection = window.getSelection();
+
+    if (!selection || selection.isCollapsed) {
+        alert("Avval passage ichidagi matnni sichqoncha bilan belgilang.");
+        return;
+    }
+
+    const range = selection.getRangeAt(0);
+    const passage = document.getElementById("passageContent");
+
+    if (!passage.contains(range.commonAncestorContainer)) {
+        alert("Faqat passage ichidagi matnni belgilashingiz mumkin.");
+        return;
+    }
+
+    const span = document.createElement("mark");
+    span.className = "highlighted";
+
+    try {
+        range.surroundContents(span);
+        selection.removeAllRanges();
+    } catch (error) {
+        alert("Bir nechta alohida elementni bir vaqtda belgilash mumkin emas. Matnni kichikroq tanlang.");
+    }
+}
+
+function removeHighlights() {
+    document.querySelectorAll("#passageContent mark.highlighted").forEach(mark => {
+        const parent = mark.parentNode;
+        while (mark.firstChild) parent.insertBefore(mark.firstChild, mark);
+        parent.removeChild(mark);
+        parent.normalize();
+    });
+}
+
+function changeFont(amount) {
+    fontSize = Math.max(13, Math.min(24, fontSize + amount));
+    document.getElementById("passageContent").style.fontSize = fontSize + "px";
+}
+
+// DARK / LIGHT MODE
+function toggleTheme() {
+    document.body.classList.toggle("dark");
+
+    const dark = document.body.classList.contains("dark");
+    localStorage.setItem(THEME_KEY, dark ? "dark" : "light");
+
+    document.getElementById("themeButton").textContent =
+        dark ? "☀️ Light" : "🌙 Dark";
+}
+
+function loadTheme() {
+    const theme = localStorage.getItem(THEME_KEY);
+
+    if (theme === "dark") {
+        document.body.classList.add("dark");
+        document.getElementById("themeButton").textContent = "☀️ Light";
+    }
+}
+
+// TIMER
+function updateTimer() {
+    if (submitted) return;
+
+    const minutes = Math.floor(totalSeconds / 60);
+    const seconds = totalSeconds % 60;
+
+    document.getElementById("timer").textContent =
+        String(minutes).padStart(2, "0") + ":" +
+        String(seconds).padStart(2, "0");
+
+    if (totalSeconds <= 300) {
+        document.getElementById("timer").classList.add("warning");
+    }
+
+    if (totalSeconds <= 0) {
+        clearInterval(timerInterval);
+        submitTest(true);
+        return;
+    }
+
+    totalSeconds--;
+}
+
+// SUBMIT TEST
+function submitTest(timeUp = false) {
+    if (submitted) return;
+
+    if (!timeUp) {
+        const confirmFinish = confirm(
+            "Testni yakunlamoqchimisiz?\n\n" +
+            "HA tugmasini bossangiz, javoblaringiz tekshiriladi.\n" +
+            "YO‘Q tugmasini bossangiz, testni davom ettirishingiz mumkin."
+        );
+
+        if (!confirmFinish) return;
+    }
+
+    submitted = true;
+    clearInterval(timerInterval);
+
+    let score = 0;
+    let answered = 0;
+    let wrong = 0;
+    let reviewHTML = "";
+
+    for (let i = 27; i <= 40; i++) {
+        const userAnswer = normalize(getAnswer(i));
+        const answerData = correctAnswers[i];
+        const accepted = answerData.answers.map(normalize);
+        const isCorrect = accepted.includes(userAnswer);
+
+        const question = document.getElementById("question" + i);
+        const feedback = question.querySelector(".feedback");
+
+        question.classList.remove("correct", "wrong");
+
+        if (userAnswer !== "") answered++;
+
+        if (isCorrect) {
+            score++;
+            question.classList.add("correct");
+
+            feedback.innerHTML = `
+                <div class="correct-text">✓ Correct answer!</div>
+                <div class="evidence-box">
+                    <div><b>Correct answer:</b> ${escapeHTML(answerData.display)}</div>
+                    <div class="evidence-title">📖 Evidence:</div>
+                    <div class="evidence-text">${escapeHTML(answerData.evidence)}</div>
+                    <div class="explanation"><b>Explanation:</b> ${escapeHTML(answerData.explanation)}</div>
+                </div>
+            `;
+        } else {
+            wrong++;
+            question.classList.add("wrong");
+
+            feedback.innerHTML = `
+                <div class="wrong-text">
+                    ✗ Your answer: ${escapeHTML(userAnswer || "Not answered")}
+                </div>
+                <div class="evidence-box">
+                    <div class="correct-text">
+                        ✓ Correct answer: ${escapeHTML(answerData.display)}
+                    </div>
+                    <div class="evidence-title">📖 Evidence:</div>
+                    <div class="evidence-text">${escapeHTML(answerData.evidence)}</div>
+                    <div class="explanation">
+                        <b>Explanation:</b> ${escapeHTML(answerData.explanation)}
+                    </div>
+                </div>
+            `;
+        }
+
+        question.querySelectorAll("input, select").forEach(input => {
+            input.disabled = true;
+        });
+
+        reviewHTML += `
+            <p>
+                <b>Question ${i}:</b>
+                ${isCorrect
+                    ? '<span class="correct-text">✓ Correct</span>'
+                    : '<span class="wrong-text">✗ Incorrect</span>'}
+                <br>
+                Your answer: ${escapeHTML(userAnswer || "Not answered")}
+                <br>
+                Correct answer: <b>${escapeHTML(answerData.display)}</b>
+            </p>
+        `;
+    }
+
+    const percentage = Math.round((score / 14) * 100);
+
+    document.getElementById("result").style.display = "block";
+    document.getElementById("score").textContent = score + " / 14";
+    document.getElementById("percentage").textContent =
+        "Your score: " + percentage + "%";
+    document.getElementById("answered").textContent =
+        "Answered: " + answered + " / 14 | Incorrect: " + wrong;
+    document.getElementById("progressFill").style.width = percentage + "%";
+
+    let message = "";
+
+    if (score === 14) {
+        message = "Excellent! All answers are correct!";
+    } else if (score >= 10) {
+        message = "Great work! Keep practising.";
+    } else if (score >= 7) {
+        message = "Good effort! Review your mistakes.";
+    } else {
+        message = "Keep practising and review the explanations.";
+    }
+
+    if (timeUp) message += " Time is up!";
+
+    document.getElementById("resultMessage").textContent = message;
+    document.getElementById("reviewSummary").innerHTML = reviewHTML;
+
+    document.getElementById("topSubmit").disabled = true;
+    document.getElementById("bottomSubmit").disabled = true;
+    document.getElementById("reviewButton").style.display = "inline-block";
+
+    localStorage.removeItem(STORAGE_KEY);
+
+    updateNavigation();
+
+    document.getElementById("result").scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+
+// REVIEW MODE
+function toggleReview() {
+    reviewMode = !reviewMode;
+
+    document.querySelectorAll(".question").forEach(question => {
+        if (!reviewMode) {
+            question.classList.remove("review-hidden");
+        } else if (question.classList.contains("wrong")) {
+            question.classList.remove("review-hidden");
+        } else {
+            question.classList.add("review-hidden");
+        }
+    });
+
+    document.getElementById("reviewButton").textContent =
+        reviewMode ? "Show All Questions" : "📋 Review Mode";
+}
+
+// RESET
+function resetTest() {
+    const confirmReset = confirm(
+        "Testni qaytadan boshlamoqchimisiz? Barcha javoblaringiz o‘chadi."
+    );
+
+    if (confirmReset) {
+        localStorage.removeItem(STORAGE_KEY);
+        location.reload();
+    }
+}
+
+// START
+renderQuestions();
+loadAnswers();
+loadTheme();
+updateTimer();
+timerInterval = setInterval(updateTimer, 1000);
+
+</script>
+
+</body>
+</html>
