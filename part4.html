@@ -1,0 +1,833 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdukhamidov Shoxruxbek | IELTS Listening Part 4</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --body-bg: #eeeeee;
+    --paper-bg: #ffffff;
+    --text: #202938;
+    --muted: #667085;
+    --header-bg: linear-gradient(120deg, #071a3b, #123d75);
+    --border: #dce2eb;
+    --input-bg: #ffffff;
+    --question-bg: #f7f9fc;
+    --blue: #1764c0;
+    --blue-hover: #0d4e9c;
+    --green-bg: #e7f8ed;
+    --green-text: #137333;
+    --red-bg: #fdeaea;
+    --red-text: #c62828;
+    --shadow: 0 5px 22px rgba(0,0,0,0.08);
+}
+
+body.dark {
+    --body-bg: #101827;
+    --paper-bg: #1b2638;
+    --text: #edf2fa;
+    --muted: #aab6c8;
+    --header-bg: linear-gradient(120deg, #080e1b, #142b4c);
+    --border: #35445b;
+    --input-bg: #111c2d;
+    --question-bg: #202e43;
+    --blue: #397fda;
+    --blue-hover: #2868bb;
+    --green-bg: #173c2b;
+    --green-text: #79dfa0;
+    --red-bg: #482526;
+    --red-text: #ff9999;
+    --shadow: 0 5px 22px rgba(0,0,0,0.25);
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--body-bg);
+    color: var(--text);
+    transition: background 0.25s, color 0.25s;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background: var(--header-bg);
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    border: 2px solid white;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.brand h1 {
+    font-size: 19px;
+    letter-spacing: 0.5px;
+}
+
+.brand p {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.theme-btn {
+    border: 1px solid rgba(255,255,255,0.5);
+    background: rgba(255,255,255,0.12);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.theme-btn:hover {
+    background: rgba(255,255,255,0.23);
+}
+
+.submit-top {
+    background: #ffffff;
+    color: #123d75;
+    border: none;
+    border-radius: 9px;
+    padding: 11px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-top:hover {
+    background: #e5efff;
+}
+
+/* MAIN */
+
+.container {
+    max-width: 1100px;
+    margin: 28px auto;
+    padding: 0 15px;
+}
+
+.paper {
+    background: var(--paper-bg);
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: var(--shadow);
+    transition: background 0.25s;
+}
+
+.test-heading {
+    text-align: center;
+    margin-bottom: 24px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+}
+
+.test-heading h2 {
+    font-size: 25px;
+    color: var(--text);
+    margin-bottom: 5px;
+}
+
+.test-heading p {
+    color: var(--muted);
+}
+
+.section-label {
+    display: inline-block;
+    background: var(--blue);
+    color: white;
+    padding: 5px 13px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* AUDIO */
+
+.audio-section {
+    background: var(--question-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 25px;
+}
+
+.audio-section h3 {
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+audio {
+    width: 100%;
+    margin-top: 5px;
+}
+
+/* QUESTIONS */
+
+.instructions {
+    background: var(--question-bg);
+    border-left: 4px solid var(--blue);
+    padding: 15px 18px;
+    border-radius: 7px;
+    margin-bottom: 22px;
+}
+
+.instructions strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.notes-title {
+    text-align: center;
+    font-size: 21px;
+    margin: 18px 0 5px;
+}
+
+.notes-subtitle {
+    text-align: center;
+    color: var(--muted);
+    margin-bottom: 22px;
+}
+
+.notes-box {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+    background: var(--paper-bg);
+}
+
+.notes-box h3 {
+    color: var(--blue);
+    font-size: 19px;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+}
+
+.notes-box ul {
+    list-style: none;
+}
+
+.notes-box li {
+    margin-bottom: 17px;
+    line-height: 2;
+}
+
+.notes-box li:last-child {
+    margin-bottom: 0;
+}
+
+.answer-input {
+    display: inline-block;
+    width: 170px;
+    max-width: 100%;
+    border: 1px solid var(--border);
+    background: var(--input-bg);
+    color: var(--text);
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-size: 15px;
+    margin: 3px 4px;
+    outline: none;
+    transition: border 0.2s;
+}
+
+.answer-input:focus {
+    border: 2px solid var(--blue);
+}
+
+.question-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--blue);
+    color: white;
+    width: 27px;
+    height: 27px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.conclusion {
+    margin-top: 25px;
+}
+
+/* ANSWER FEEDBACK */
+
+.answer-input.correct {
+    border: 2px solid #22a45a;
+    background: var(--green-bg);
+    color: var(--green-text);
+}
+
+.answer-input.wrong {
+    border: 2px solid #e04444;
+    background: var(--red-bg);
+    color: var(--red-text);
+}
+
+.feedback {
+    display: block;
+    margin: 5px 0 0 35px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.feedback.correct-text {
+    color: var(--green-text);
+}
+
+.feedback.wrong-text {
+    color: var(--red-text);
+}
+
+/* BUTTONS */
+
+.bottom-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.action-btn {
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.submit-btn {
+    background: var(--blue);
+    color: white;
+}
+
+.submit-btn:hover {
+    background: var(--blue-hover);
+}
+
+.clear-btn {
+    background: #697586;
+    color: white;
+}
+
+.clear-btn:hover {
+    background: #4c5868;
+}
+
+/* RESULT */
+
+.result {
+    display: none;
+    margin-top: 25px;
+    padding: 22px;
+    border-radius: 10px;
+    background: var(--question-bg);
+    border: 1px solid var(--border);
+    text-align: center;
+}
+
+.result h2 {
+    margin-bottom: 8px;
+}
+
+.score {
+    font-size: 34px;
+    color: var(--blue);
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.result p {
+    color: var(--muted);
+}
+
+footer {
+    text-align: center;
+    color: var(--muted);
+    padding: 22px 10px;
+    font-size: 13px;
+}
+
+/* MOBILE */
+
+@media(max-width: 650px) {
+    header {
+        padding: 15px;
+    }
+
+    .brand h1 {
+        font-size: 15px;
+    }
+
+    .logo {
+        width: 42px;
+        height: 42px;
+    }
+
+    .paper {
+        padding: 17px;
+    }
+
+    .test-heading h2 {
+        font-size: 21px;
+    }
+
+    .notes-box {
+        padding: 15px;
+    }
+
+    .answer-input {
+        width: 135px;
+    }
+
+    .notes-box li {
+        line-height: 2.1;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        <div class="logo">AS</div>
+        <div>
+            <h1>ABDUKHAMIDOV SHOXRUXBEK</h1>
+            <p>IELTS LISTENING PRACTICE</p>
+        </div>
+    </div>
+
+    <div class="header-actions">
+        <button class="theme-btn" id="themeBtn" onclick="toggleTheme()">
+            🌙 Tungi rejim
+        </button>
+
+        <button class="submit-top" onclick="submitTest()">
+            Submit Test
+        </button>
+    </div>
+</header>
+
+<div class="container">
+<div class="paper">
+
+    <div class="test-heading">
+        <span class="section-label">LISTENING PART 4</span>
+        <h2>Questions 31–40</h2>
+        <p>Note Completion</p>
+    </div>
+
+    <!-- AUDIO -->
+    <div class="audio-section">
+        <h3>🎧 Listening Audio</h3>
+
+        <!-- Audio fayling nomini shu yerda almashtir -->
+        <audio controls>
+            <source src="test11.wav" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+    <!-- INSTRUCTIONS -->
+    <div class="instructions">
+        <strong>Questions 31–40</strong>
+        Complete the notes below.
+
+        <br>
+        Write <strong>ONE WORD ONLY</strong> for each answer.
+    </div>
+
+    <div class="notes-box">
+
+        <h2 class="notes-title">
+            The Engineer Sarah Guppy, 1770–1852
+        </h2>
+
+        <p class="notes-subtitle">Complete the notes using the recording.</p>
+
+        <!-- BACKGROUND -->
+        <h3>Background</h3>
+
+        <ul>
+            <li>
+                Women were active in many areas of 19th-century British society,
+                e.g. Jane Harrison was the first female
+
+                <span class="question-number">31</span>
+                <input class="answer-input" id="q31"
+                    type="text" placeholder="Your answer"
+                    autocomplete="off">
+                <span class="feedback" id="f31"></span>
+            </li>
+
+            <li>
+                By the end of the century there were 140 female dentists and 212
+
+                <span class="question-number">32</span>
+                <input class="answer-input" id="q32"
+                    type="text" placeholder="Your answer"
+                    autocomplete="off">
+                <span class="feedback" id="f32"></span>
+
+                , as well as many musicians and actors.
+            </li>
+        </ul>
+
+        <!-- SARAH GUPPY -->
+        <div style="margin-top:25px;">
+            <h3>Sarah Guppy</h3>
+        </div>
+
+        <ul>
+            <li>
+                Was born in Birmingham and moved to Bristol with her husband.
+            </li>
+
+            <li>
+                Designed bridges that could survive
+
+                <span class="question-number">33</span>
+                <input class="answer-input" id="q33"
+                    type="text" placeholder="Your answer"
+                    autocomplete="off">
+                <span class="feedback" id="f33"></span>
+            </li>
+
+            <li>
+                Built
+
+                <span class="question-number">34</span>
+                <input class="answer-input" id="q34"
+                    type="text" placeholder="Your answer"
+                    autocomplete="off">
+                <span class="feedback" id="f34"></span>
+
+                of the Clifton Suspension Bridge.
+            </li>
+
+            <li>
+                Was a significant
+
+                <span class="question-number">35</span>
+                <input class="answer-input" id="q35"
+                    type="text" placeholder="Your answer"
+                    autocomplete="off">
+                <span class="feedback" id="f35"></span>
+
+                in the Clifton Suspension Bridge together with her husband.
+            </li>
+
+            <li>
+                Designed a ‘barnacle buster’ that allowed
+
+                <span class="question-number">36</span>
+                <input class="answer-input" id="q36"
+                    type="text" placeholder="Your answer"
+                    autocomplete="off">
+                <span class="feedback" id="f36"></span>
+
+                to go faster.
+            </li>
+
+            <li>
+                Helped stop
+
+                <span class="question-number">37</span>
+                <input class="answer-input" id="q37"
+                    type="text" placeholder="Your answer"
+                    autocomplete="off">
+                <span class="feedback" id="f37"></span>
+
+                near railway lines.
+            </li>
+
+            <li>
+                Built an amusing machine for making different parts of
+
+                <span class="question-number">38</span>
+                <input class="answer-input" id="q38"
+                    type="text" placeholder="Your answer"
+                    autocomplete="off">
+                <span class="feedback" id="f38"></span>
+
+                at the same time.
+            </li>
+
+            <li>
+                Designed an early type of
+
+                <span class="question-number">39</span>
+                <input class="answer-input" id="q39"
+                    type="text" placeholder="Your answer"
+                    autocomplete="off">
+                <span class="feedback" id="f39"></span>
+
+                equipment.
+            </li>
+        </ul>
+
+        <!-- CONCLUSIONS -->
+        <div class="conclusion">
+            <h3>Conclusions</h3>
+
+            <ul>
+                <li>
+                    Other women worked as engineers, e.g. Ada Lovelace and
+                    Hertha Marks Ayrton.
+                </li>
+
+                <li>
+                    It was not until 1906 that a woman
+
+                    <span class="question-number">40</span>
+                    <input class="answer-input" id="q40"
+                        type="text" placeholder="Your answer"
+                        autocomplete="off">
+                    <span class="feedback" id="f40"></span>
+
+                    in engineering.
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="bottom-buttons">
+        <button class="action-btn submit-btn" onclick="submitTest()">
+            Submit Test
+        </button>
+
+        <button class="action-btn clear-btn" onclick="clearTest()">
+            Clear Answers
+        </button>
+    </div>
+
+    <!-- RESULT -->
+    <div class="result" id="result">
+        <h2>Test Result</h2>
+        <div class="score" id="score">0 / 10</div>
+        <h3 id="percentage">0%</h3>
+        <p id="resultMessage"></p>
+    </div>
+
+</div>
+</div>
+
+<footer>
+    © 2026 Abdukhamidov Shoxruxbek | IELTS Listening Practice
+</footer>
+
+<script>
+
+/* CORRECT ANSWERS */
+
+const correctAnswers = {
+    31: "academic",
+    32: "doctors",
+    33: "floods",
+    34: "models",
+    35: "investor",
+    36: "ships",
+    37: "erosion",
+    38: "breakfast",
+    39: "gym",
+    40: "graduated"
+};
+
+
+/* THEME: LIGHT / DARK */
+
+function applyTheme(theme) {
+    if (theme === "dark") {
+        document.body.classList.add("dark");
+        document.getElementById("themeBtn").textContent = "☀️ Kunduzgi rejim";
+    } else {
+        document.body.classList.remove("dark");
+        document.getElementById("themeBtn").textContent = "🌙 Tungi rejim";
+    }
+}
+
+function toggleTheme() {
+    const isDark = document.body.classList.contains("dark");
+    const newTheme = isDark ? "light" : "dark";
+
+    localStorage.setItem("ieltsTheme", newTheme);
+    applyTheme(newTheme);
+}
+
+/* Load saved theme */
+
+const savedTheme = localStorage.getItem("ieltsTheme") || "light";
+applyTheme(savedTheme);
+
+
+/* NORMALIZE ANSWER */
+
+function normalizeAnswer(answer) {
+    return answer.trim().toLowerCase().replace(/\s+/g, " ");
+}
+
+
+/* SUBMIT TEST */
+
+function submitTest() {
+
+    const confirmation = confirm(
+        "Testni yakunlashni xohlaysizmi?\n\n" +
+        "Agar YES tugmasini bossangiz, javoblaringiz tekshiriladi."
+    );
+
+    if (!confirmation) {
+        return;
+    }
+
+    let score = 0;
+    let unanswered = 0;
+
+    for (let i = 31; i <= 40; i++) {
+
+        const input = document.getElementById("q" + i);
+        const feedback = document.getElementById("f" + i);
+
+        const userAnswer = normalizeAnswer(input.value);
+        const correctAnswer = normalizeAnswer(correctAnswers[i]);
+
+        input.classList.remove("correct", "wrong");
+        feedback.className = "feedback";
+
+        if (userAnswer === "") {
+            unanswered++;
+
+            input.classList.add("wrong");
+            feedback.textContent = "No answer. Correct answer: " + correctAnswers[i];
+            feedback.classList.add("wrong-text");
+
+        } else if (userAnswer === correctAnswer) {
+
+            score++;
+
+            input.classList.add("correct");
+            feedback.textContent = "✓ Correct";
+            feedback.classList.add("correct-text");
+
+        } else {
+
+            input.classList.add("wrong");
+            feedback.textContent = "✗ Incorrect. Correct answer: " + correctAnswers[i];
+            feedback.classList.add("wrong-text");
+        }
+    }
+
+    const percentage = Math.round((score / 10) * 100);
+
+    document.getElementById("score").textContent = score + " / 10";
+    document.getElementById("percentage").textContent = percentage + "%";
+
+    let message = "";
+
+    if (score === 10) {
+        message = "Excellent! All answers are correct.";
+    } else if (score >= 7) {
+        message = "Very good! Keep practising.";
+    } else if (score >= 5) {
+        message = "Good effort! Review your mistakes.";
+    } else {
+        message = "Keep practising. You can improve!";
+    }
+
+    message += " Unanswered questions: " + unanswered + ".";
+
+    document.getElementById("resultMessage").textContent = message;
+
+    const resultBox = document.getElementById("result");
+    resultBox.style.display = "block";
+
+    resultBox.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+
+
+/* CLEAR TEST */
+
+function clearTest() {
+
+    const confirmation = confirm(
+        "Barcha javoblarni o'chirmoqchimisiz?"
+    );
+
+    if (!confirmation) {
+        return;
+    }
+
+    for (let i = 31; i <= 40; i++) {
+
+        const input = document.getElementById("q" + i);
+        const feedback = document.getElementById("f" + i);
+
+        input.value = "";
+        input.classList.remove("correct", "wrong");
+
+        feedback.textContent = "";
+        feedback.className = "feedback";
+    }
+
+    document.getElementById("result").style.display = "none";
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+</script>
+
+</body>
+</html>
