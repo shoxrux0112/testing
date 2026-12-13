@@ -1,0 +1,1403 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Abdukhamidov Shoxruxbek | IELTS Reading</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #eef2f8;
+    --panel: #ffffff;
+    --text: #202938;
+    --muted: #64748b;
+    --border: #dce3ed;
+    --question: #f7f9fc;
+    --blue: #1764c0;
+    --green: #168447;
+    --red: #dc2626;
+    --header: linear-gradient(110deg,#071a3b,#123d75);
+}
+
+body.dark {
+    --bg: #101827;
+    --panel: #1b2638;
+    --text: #edf2fa;
+    --muted: #aab6c8;
+    --border: #35445b;
+    --question: #202e43;
+    --blue: #4b91ed;
+    --green: #65d995;
+    --red: #ff8888;
+    --header: linear-gradient(110deg,#080e1b,#142b4c);
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: .2s;
+}
+
+/* HEADER */
+
+header {
+    background: var(--header);
+    min-height: 76px;
+    padding: 12px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 12px #0002;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.brand-icon {
+    font-size: 38px;
+}
+
+.brand-name {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.brand-subtitle {
+    color: #8ec5ff;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.timer {
+    background: #07152b;
+    color: white;
+    border: 1px solid #6388b9;
+    border-radius: 9px;
+    padding: 10px 17px;
+    font-size: 19px;
+    font-weight: bold;
+    min-width: 95px;
+    text-align: center;
+}
+
+.timer.warning {
+    background: #a51d2d;
+    border-color: #ff9da7;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+}
+
+.theme-btn {
+    background: #ffffff20;
+    color: white;
+    border: 1px solid #ffffff70;
+    padding: 11px;
+    border-radius: 8px;
+}
+
+.submit-top,
+.submit-button {
+    background: #0875f5;
+    color: white;
+    padding: 12px 19px;
+    border-radius: 8px;
+}
+
+.submit-top:hover,
+.submit-button:hover {
+    background: #075ac0;
+}
+
+/* MAIN */
+
+.main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 15px;
+    height: calc(100vh - 76px);
+}
+
+.panel {
+    background: var(--panel);
+    border-radius: 11px;
+    overflow-y: auto;
+    padding: 24px;
+    min-width: 0;
+    box-shadow: 0 2px 10px #0000000d;
+}
+
+.instruction {
+    background: var(--question);
+    border-left: 4px solid var(--blue);
+    padding: 15px;
+    border-radius: 7px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.passage-title {
+    font-size: 23px;
+    font-weight: bold;
+    color: var(--blue);
+    line-height: 1.4;
+    margin-bottom: 22px;
+}
+
+.passage p {
+    font-size: 15px;
+    line-height: 1.85;
+    text-align: justify;
+    margin-bottom: 18px;
+}
+
+.passage h3 {
+    font-size: 18px;
+    color: var(--blue);
+    margin: 23px 0 9px;
+}
+
+/* QUESTIONS */
+
+.question-heading {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.question-instruction {
+    line-height: 1.7;
+    margin-bottom: 17px;
+    color: var(--muted);
+}
+
+.section-title {
+    background: var(--question);
+    color: var(--blue);
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin: 28px 0 16px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.question {
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 15px;
+    margin-bottom: 13px;
+    background: var(--panel);
+}
+
+.question p {
+    margin: 0 0 12px;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.question-number {
+    color: var(--blue);
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.heading-list {
+    background: var(--question);
+    border: 1px solid var(--border);
+    padding: 15px;
+    border-radius: 8px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.answer-input,
+.heading-select {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    background: var(--panel);
+    color: var(--text);
+}
+
+.answer-input:focus,
+.heading-select:focus {
+    border-color: var(--blue);
+}
+
+/* TRUE FALSE NOT GIVEN */
+
+.options {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+}
+
+.options label {
+    border: 1px solid var(--border);
+    padding: 9px 11px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.options label:has(input:checked) {
+    background: #e8f1ff;
+    border-color: #2563eb;
+    color: #174c9b;
+}
+
+.options input {
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+/* ANSWER FEEDBACK */
+
+.correct {
+    background: #e9f9ef !important;
+    border: 1px solid #25a45c !important;
+    color: #14532d !important;
+}
+
+.wrong {
+    background: #fff0f0 !important;
+    border: 1px solid #e04444 !important;
+    color: #991b1b !important;
+}
+
+body.dark .correct {
+    background: #173c2b !important;
+    color: #a6edbd !important;
+}
+
+body.dark .wrong {
+    background: #482526 !important;
+    color: #ffaaaa !important;
+}
+
+.feedback {
+    margin-top: 12px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.correct-text {
+    color: var(--green);
+    font-weight: bold;
+}
+
+.wrong-text {
+    color: var(--red);
+    font-weight: bold;
+}
+
+.evidence-box {
+    margin-top: 12px;
+    padding: 13px;
+    background: var(--question);
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    line-height: 1.6;
+}
+
+.evidence-title {
+    font-weight: bold;
+    color: var(--blue);
+    margin-bottom: 7px;
+}
+
+.evidence-text {
+    font-style: italic;
+    padding: 10px;
+    border-left: 3px solid var(--blue);
+    background: var(--panel);
+    border-radius: 4px;
+}
+
+.explanation {
+    margin-top: 10px;
+}
+
+/* BUTTONS */
+
+.bottom-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.submit-button,
+.reset-button {
+    padding: 14px 23px;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.reset-button {
+    background: #697586;
+    color: white;
+}
+
+/* RESULT */
+
+#result {
+    display: none;
+    margin-top: 22px;
+    padding: 22px;
+    background: var(--question);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+#result h2 {
+    margin-top: 0;
+    color: var(--blue);
+}
+
+.result-score {
+    font-size: 35px;
+    font-weight: bold;
+    color: var(--blue);
+    margin: 10px 0;
+}
+
+.result-progress {
+    height: 12px;
+    border-radius: 20px;
+    background: var(--border);
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.result-progress-fill {
+    height: 100%;
+    width: 0;
+    background: #168447;
+    transition: width .5s;
+}
+
+footer {
+    text-align: center;
+    color: var(--muted);
+    padding: 20px;
+    font-size: 13px;
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+    header {
+        padding: 10px;
+    }
+
+    .brand-name {
+        font-size: 14px;
+    }
+
+    .brand-subtitle {
+        font-size: 11px;
+    }
+
+    .brand-icon {
+        font-size: 28px;
+    }
+
+    .header-right {
+        gap: 5px;
+    }
+
+    .timer {
+        font-size: 14px;
+        padding: 9px;
+        min-width: 70px;
+    }
+
+    .submit-top {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .theme-btn {
+        padding: 9px;
+        font-size: 12px;
+    }
+
+    .main {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        padding: 9px;
+    }
+
+    .panel {
+        padding: 17px;
+        overflow: visible;
+    }
+
+    .passage-title {
+        font-size: 20px;
+    }
+}
+
+@media(max-width:430px) {
+    .brand-name {
+        font-size: 12px;
+    }
+
+    .brand-icon {
+        font-size: 22px;
+    }
+
+    .theme-btn {
+        font-size: 0;
+    }
+
+    .theme-btn::first-letter {
+        font-size: 16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="brand">
+        <div class="brand-icon">📖</div>
+        <div>
+            <div class="brand-name">Abdukhamidov Shoxruxbek</div>
+            <div class="brand-subtitle">IELTS Reading Practice</div>
+        </div>
+    </div>
+
+    <div class="header-right">
+
+        <button class="theme-btn" id="themeBtn"
+                onclick="toggleTheme()">🌙</button>
+
+        <div class="timer" id="timer">20:00</div>
+
+        <button class="submit-top" id="topSubmit"
+                onclick="submitTest()">✓ Submit</button>
+
+    </div>
+
+</header>
+
+
+<div class="main">
+
+<!-- LEFT: READING PASSAGE -->
+
+<div class="panel passage">
+
+    <div class="instruction">
+        <b>Reading Passage 1</b><br>
+        You should spend about 20 minutes on Questions 1–13,
+        which are based on Reading Passage 1 below.
+    </div>
+
+    <div class="passage-title">
+        BEEN THERE; DONE THAT – IN ZERO GRAVITY
+    </div>
+
+    <h3>Section A</h3>
+
+    <p>
+    Until recently, only nation-states and their agencies were capable
+    of sending satellites and astronauts into space. We've all heard of
+    NASA, ESA, and the ISS (International Space Station), but now some
+    private firms are challenging those institutions. The question is:
+    are these companies merely chasing tourist dollars, or will their
+    space exploration benefit humanity?
+    </p>
+
+    <h3>Section B</h3>
+
+    <p>
+    Currently, there are at least four big American and two British
+    companies involved in the new space race – the mission to send
+    tourists to the edge of Earth's atmosphere. There they can experience
+    the thrills of weightlessness and the marvellous sight of our planet
+    so far away.
+    </p>
+
+    <p>
+    One such company, Blue Origin, was founded by Jeff Bezos.
+    The billionaire Bezos was the man behind Amazon, America's largest
+    online retailer. The main project of Blue Origin is a vertical
+    take-off and landing rocket, designed exclusively for tourism.
+    </p>
+
+    <p>
+    Armadillo Aerospace was also set up by a well-known American:
+    John Carmack. He gave the world the video games Doom and Quake.
+    Armadillo is developing a similar spacecraft to that of Blue Origin.
+    Fares for suborbital trips will start at around $100,000.
+    </p>
+
+    <p>
+    Although the spacecraft is still in the testing stage, a travel
+    agency, Space Adventures, has signed a deal with Armadillo to sell seats.
+    </p>
+
+    <p>
+    A cheaper alternative to Armadillo's trip may be a ride on a Lynx
+    spacecraft. This is the brainchild of Jeff Greason, of XCOR Aerospace.
+    This company subcontracts for NASA and is well known for producing
+    reliable craft. Its new tourist spacecraft can take off and land on a
+    runway at a civilian airport. It may be able to make four daily
+    suborbital flights but will carry only one passenger each time.
+    </p>
+
+    <p>
+    Richard Branson, a British entrepreneur, is planning to start
+    space-tourist flights on his Virgin Galactic craft. These will carry
+    six passengers, paying up to $200,000 for their space thrill.
+    Once thrust upwards, the craft will head for the edge of the
+    atmosphere. The whole journey will last just a few minutes.
+    </p>
+
+    <p>
+    Starchaser, a company headed by Briton, Steve Bennet, hopes its
+    rockets will offer a more enduring experience – a 20-minute flight,
+    several minutes of which will be spent in zero gravity.
+    </p>
+
+    <p>
+    But probably the most impressive private space company is SpaceX.
+    This was set up by Elon Musk, an internet entrepreneur born in
+    South Africa. Musk made his fortune creating PayPal, which eBay
+    bought from him for $1.5bn. While anyone else with that kind of
+    money may well have retired, Musk works 100 hours a week at his
+    Los Angeles rocket factory, intent on realising his dream.
+    </p>
+
+    <h3>Section C</h3>
+
+    <p>
+    For Musk, space travel is not just about ticking things off in a
+    Lonely Planet guidebook. He believes the future of humanity lies
+    in its ability to colonise other planets. Since his days as a student
+    at Penn State University, he has been passionate about the future.
+    He is certain that living on other planets is the only way humans
+    can prevent self-destruction or save themselves from a catastrophic
+    event like the impact of a large meteorite.
+    </p>
+
+    <p>
+    Musk established SpaceX in 2002. Yet within only seven years,
+    it had launched a satellite from its rocket, Falcon 1. By contrast,
+    agencies like NASA and ESA take decades to achieve similar feats.
+    In 2010, SpaceX sent its much larger Falcon 9 rocket into space.
+    The next venture is to provide a taxi service to the ISS with Dragon,
+    a small shuttle that Falcon 9 launches. This will deliver cargo and
+    astronauts to the station. Dragon is radically different in design
+    from the existing Shuttle, and far less costly.
+    </p>
+
+    <h3>Section D</h3>
+
+    <p>
+    In fact, before building Falcon and Dragon, Musk thoroughly
+    researched the costs of building and launching rockets. He could
+    not understand why government agencies spent so much money on
+    these activities, and he concluded, quite simply, that they were
+    inefficient. To prove his theory, SpaceX has produced the Merlin
+    engine, which is elegantly designed, extremely powerful, and
+    relatively cheap. It runs on highly refined kerosene that costs half
+    the price of other rocket fuel. In most of SpaceX's spacecraft,
+    parts are re-usable, an innovation in the industry. There are also
+    fewer stages in rocket transformation. That is: there are fewer
+    times a rocket separates into smaller parts. All of this means
+    spacecraft can be produced at a fraction of the cost of competitors
+    while maintaining the same high safety standards.
+    </p>
+
+    <h3>Section E</h3>
+
+    <p>
+    Musk maintains that the Falcon 9, a rocket that carries astronauts,
+    is so powerful it could already reach Mars if it were assembled in
+    Earth's orbit. He believes this technological advance will occur
+    within 20 years – something most experts consider unlikely.
+    Moreover, he firmly believes living on Mars is possible within the
+    lifetime of his children. For him, the new space race is not only
+    about selling tickets for a mind-blowing ride, but also about
+    securing the future of our species.
+    </p>
+
+    <p>
+    For other private companies, however, there is no urge to invest
+    heavily in missions to distant planets. Making a profit at the high
+    end of the tourist market here on Earth is their only goal.
+    </p>
+
+</div>
+
+
+<!-- RIGHT: QUESTIONS -->
+
+<div class="panel questions">
+
+    <div class="question-heading">Questions 1–4</div>
+
+    <div class="question-instruction">
+        Reading Passage 1 has five sections: A–E.<br><br>
+
+        Choose the correct heading for sections B–E from the
+        list of headings below.<br><br>
+
+        Write the correct number, i–vii.
+    </div>
+
+    <div class="heading-list">
+        <b>List of Headings</b><br>
+        i. To colonise or generate revenue?<br>
+        ii. The big six<br>
+        iii. NASA spends too much<br>
+        iv. It's not rocket science<br>
+        v. Public or private spacecraft?<br>
+        vi. Why Americans dominate<br>
+        vii. An idealist and a realist
+    </div>
+
+    <div id="headingQuestions"></div>
+
+
+    <div class="section-title">Questions 5–9</div>
+
+    <div class="question-instruction">
+        Choose NO MORE THAN TWO WORDS AND/OR A NUMBER
+        from the passage for each answer.
+    </div>
+
+    <div class="question" data-q="5">
+        <p>
+            <span class="question-number">5.</span>
+            A ticket on one of Armadillo Aerospace's trips into
+            space is likely to cost:
+        </p>
+        <input class="answer-input" id="q5"
+               placeholder="Your answer">
+        <div class="feedback"></div>
+    </div>
+
+    <div class="question" data-q="6">
+        <p>
+            <span class="question-number">6.</span>
+            A single passenger will journey on a(n)
+            ______ spacecraft.
+        </p>
+        <input class="answer-input" id="q6"
+               placeholder="Your answer">
+        <div class="feedback"></div>
+    </div>
+
+    <div class="question" data-q="7">
+        <p>
+            <span class="question-number">7.</span>
+            A ride on Virgin Galactic will take only
+            ______ minutes.
+        </p>
+        <input class="answer-input" id="q7"
+               placeholder="Your answer">
+        <div class="feedback"></div>
+    </div>
+
+    <div class="question" data-q="8">
+        <p>
+            <span class="question-number">8.</span>
+            On a Starchaser spacecraft, a passenger will
+            experience ______ minutes of weightlessness.
+        </p>
+        <input class="answer-input" id="q8"
+               placeholder="Your answer">
+        <div class="feedback"></div>
+    </div>
+
+    <div class="question" data-q="9">
+        <p>
+            <span class="question-number">9.</span>
+            Elon Musk sold ______, and set up SpaceX,
+            which builds rockets.
+        </p>
+        <input class="answer-input" id="q9"
+               placeholder="Your answer">
+        <div class="feedback"></div>
+    </div>
+
+
+    <div class="section-title">Questions 10–13</div>
+
+    <div class="question-instruction">
+        Do the following statements agree with the information
+        in Reading Passage 1?
+
+        <br><br>
+
+        <b>TRUE</b> – if the statement agrees with the information.<br>
+        <b>FALSE</b> – if the statement contradicts the information.<br>
+        <b>NOT GIVEN</b> – if there is no information on this.
+    </div>
+
+    <div id="tfQuestions"></div>
+
+
+    <div class="bottom-actions">
+
+        <button class="submit-button" id="bottomSubmit"
+                onclick="submitTest()">
+            ✓ Submit Answers
+        </button>
+
+        <button class="reset-button" onclick="resetTest()">
+            ↻ Try Again
+        </button>
+
+    </div>
+
+
+    <div id="result">
+
+        <h2>🎯 Test Result</h2>
+
+        <div class="result-score" id="score">0 / 13</div>
+
+        <div class="result-progress">
+            <div class="result-progress-fill"
+                 id="progressFill"></div>
+        </div>
+
+        <p id="percentage"></p>
+        <p id="answered"></p>
+        <p id="result-message"></p>
+
+    </div>
+
+</div>
+</div>
+
+<footer>
+    © 2026 Abdukhamidov Shoxruxbek | IELTS Reading Practice
+</footer>
+
+
+<script>
+
+/* =================================
+   QUESTIONS 1–4: MATCHING HEADINGS
+================================= */
+
+const headingOptions = [
+    ["i","To colonise or generate revenue?"],
+    ["ii","The big six"],
+    ["iii","NASA spends too much"],
+    ["iv","It's not rocket science"],
+    ["v","Public or private spacecraft?"],
+    ["vi","Why Americans dominate"],
+    ["vii","An idealist and a realist"]
+];
+
+const headingQuestions = [
+    {number:1, section:"B"},
+    {number:2, section:"C"},
+    {number:3, section:"D"},
+    {number:4, section:"E"}
+];
+
+const headingContainer =
+    document.getElementById("headingQuestions");
+
+headingQuestions.forEach(item => {
+
+    const div = document.createElement("div");
+
+    div.className = "question";
+    div.dataset.q = item.number;
+
+    let options = `<option value="">Select heading</option>`;
+
+    headingOptions.forEach(option => {
+
+        options += `
+            <option value="${option[0]}">
+                ${option[0]}. ${option[1]}
+            </option>
+        `;
+
+    });
+
+    div.innerHTML = `
+        <p>
+            <span class="question-number">${item.number}.</span>
+            Section ${item.section}
+        </p>
+
+        <select class="heading-select" id="q${item.number}">
+            ${options}
+        </select>
+
+        <div class="feedback"></div>
+    `;
+
+    headingContainer.appendChild(div);
+
+});
+
+
+/* =================================
+   QUESTIONS 10–13: TRUE/FALSE/NG
+================================= */
+
+const tfQuestions = [
+    "Musk is a keen supporter of human settlement in space.",
+
+    "Overall, SpaceX's rockets are faster than its competitors.",
+
+    "Musk believes a manned spacecraft will reach Mars within 20 years.",
+
+    "Most private space companies share Musk's enthusiasm for distant space travel."
+];
+
+const tfContainer =
+    document.getElementById("tfQuestions");
+
+tfQuestions.forEach((question,index) => {
+
+    const number = index + 10;
+
+    const div = document.createElement("div");
+
+    div.className = "question";
+    div.dataset.q = number;
+
+    div.innerHTML = `
+        <p>
+            <span class="question-number">${number}.</span>
+            ${question}
+        </p>
+
+        <div class="options">
+
+            <label>
+                <input type="radio" name="q${number}" value="true">
+                A. TRUE
+            </label>
+
+            <label>
+                <input type="radio" name="q${number}" value="false">
+                B. FALSE
+            </label>
+
+            <label>
+                <input type="radio" name="q${number}" value="not given">
+                C. NOT GIVEN
+            </label>
+
+        </div>
+
+        <div class="feedback"></div>
+    `;
+
+    tfContainer.appendChild(div);
+
+});
+
+
+/* =================================
+   ANSWER KEY
+================================= */
+
+const correctAnswers = {
+
+    1: {
+        answers: ["ii"],
+        evidence: "Currently, there are at least four big American and two British companies involved in the new space race.",
+        explanation: "Section B introduces six major companies involved in the new space race."
+    },
+
+    2: {
+        answers: ["vii"],
+        evidence: "He believes the future of humanity lies in its ability to colonise other planets.",
+        explanation: "Section C presents Musk's ambitious ideas and his practical efforts to make space exploration possible."
+    },
+
+    3: {
+        answers: ["iv"],
+        evidence: "He could not understand why government agencies spent so much money on these activities, and he concluded, quite simply, that they were inefficient.",
+        explanation: "Section D explains how Musk challenged traditional rocket production and developed cheaper technology."
+    },
+
+    4: {
+        answers: ["i"],
+        evidence: "For him, the new space race is not only about selling tickets for a mind-blowing ride, but also about securing the future of our species. For other private companies, however, there is no urge to invest heavily in missions to distant planets.",
+        explanation: "Section E contrasts colonising other planets with generating revenue from space tourism."
+    },
+
+    5: {
+        answers: [
+            "$100,000",
+            "100,000",
+            "$100 000",
+            "100 000"
+        ],
+        evidence: "Fares for suborbital trips will start at around $100,000.",
+        explanation: "Armadillo Aerospace tickets are expected to cost around $100,000."
+    },
+
+    6: {
+        answers: ["lynx"],
+        evidence: "A cheaper alternative to Armadillo's trip may be a ride on a Lynx spacecraft. It may be able to make four daily suborbital flights but will carry only one passenger each time.",
+        explanation: "The Lynx spacecraft carries only one passenger per flight."
+    },
+
+    7: {
+        answers: ["a few"],
+        evidence: "The whole journey will last just a few minutes.",
+        explanation: "Virgin Galactic's journey will last just a few minutes."
+    },
+
+    8: {
+        answers: ["several"],
+        evidence: "A 20-minute flight, several minutes of which will be spent in zero gravity.",
+        explanation: "Starchaser passengers will experience several minutes of weightlessness."
+    },
+
+    9: {
+        answers: ["paypal"],
+        evidence: "Musk made his fortune creating PayPal, which eBay bought from him for $1.5bn.",
+        explanation: "Musk created PayPal, which was bought by eBay."
+    },
+
+    10: {
+        answers: ["true"],
+        evidence: "He believes the future of humanity lies in its ability to colonise other planets.",
+        explanation: "Musk strongly supports human settlement on other planets."
+    },
+
+    11: {
+        answers: ["not given"],
+        evidence: "All of this means spacecraft can be produced at a fraction of the cost of competitors while maintaining the same high safety standards.",
+        explanation: "The passage discusses cost and safety, but does not compare the speed of SpaceX rockets with competitors."
+    },
+
+    12: {
+        answers: ["true"],
+        evidence: "Musk maintains that the Falcon 9, a rocket that carries astronauts, is so powerful it could already reach Mars if it were assembled in Earth's orbit. He believes this technological advance will occur within 20 years.",
+        explanation: "The passage links the technological advance of the astronaut-carrying Falcon 9 with reaching Mars and states that Musk believes this advance will occur within 20 years."
+    },
+
+    13: {
+        answers: ["false"],
+        evidence: "For other private companies, however, there is no urge to invest heavily in missions to distant planets. Making a profit at the high end of the tourist market here on Earth is their only goal.",
+        explanation: "Other private companies mainly want to make money from space tourism rather than explore distant planets."
+    }
+
+};
+
+
+/* =================================
+   NORMALIZE ANSWERS
+================================= */
+
+function normalize(text) {
+
+    return String(text)
+        .toLowerCase()
+        .trim()
+        .replace(/[.,!?;:]/g,"")
+        .replace(/\s+/g," ");
+
+}
+
+
+/* =================================
+   SAFE HTML
+================================= */
+
+function escapeHTML(text) {
+
+    return String(text).replace(/[&<>"']/g, character => ({
+
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#039;"
+
+    })[character]);
+
+}
+
+
+/* =================================
+   GET USER ANSWER
+================================= */
+
+function getUserAnswer(number) {
+
+    if(number >= 10) {
+
+        const selected = document.querySelector(
+            `input[name="q${number}"]:checked`
+        );
+
+        return selected ? selected.value : "";
+
+    }
+
+    return document.getElementById("q"+number).value.trim();
+
+}
+
+
+/* =================================
+   TIMER: 20 MINUTES
+================================= */
+
+let totalSeconds = 20 * 60;
+
+let submitted = false;
+
+let timerInterval;
+
+const timerElement =
+    document.getElementById("timer");
+
+
+function updateTimer() {
+
+    if(submitted) return;
+
+    const minutes = Math.floor(totalSeconds / 60);
+
+    const seconds = totalSeconds % 60;
+
+    timerElement.innerText =
+        String(minutes).padStart(2,"0") + ":" +
+        String(seconds).padStart(2,"0");
+
+    if(totalSeconds <= 300) {
+
+        timerElement.classList.add("warning");
+
+    }
+
+    if(totalSeconds <= 0) {
+
+        clearInterval(timerInterval);
+
+        timerElement.innerText = "00:00";
+
+        submitTest(true);
+
+        return;
+
+    }
+
+    totalSeconds--;
+
+}
+
+updateTimer();
+
+timerInterval = setInterval(updateTimer,1000);
+
+
+/* =================================
+   SUBMIT TEST
+================================= */
+
+function submitTest(isTimeUp = false) {
+
+    if(submitted) return;
+
+    if(!isTimeUp) {
+
+        const confirmation = confirm(
+            "Are you sure you want to finish the test?\n\n" +
+            "Press YES to check your answers.\n" +
+            "Press NO to continue the test."
+        );
+
+        if(!confirmation) return;
+
+    }
+
+    submitted = true;
+
+    clearInterval(timerInterval);
+
+    let score = 0;
+
+    let answeredCount = 0;
+
+
+    for(let number = 1; number <= 13; number++) {
+
+        const userAnswer = normalize(getUserAnswer(number));
+
+        const answerData = correctAnswers[number];
+
+        const acceptedAnswers =
+            answerData.answers.map(normalize);
+
+        const isCorrect =
+            acceptedAnswers.includes(userAnswer);
+
+        const questionBox = document.querySelector(
+            `.question[data-q="${number}"]`
+        );
+
+        const feedback =
+            questionBox.querySelector(".feedback");
+
+        questionBox.classList.remove("correct","wrong");
+
+        if(userAnswer !== "") {
+
+            answeredCount++;
+
+        }
+
+
+        if(isCorrect) {
+
+            score++;
+
+            questionBox.classList.add("correct");
+
+            feedback.innerHTML = `
+                <div class="correct-text">
+                    ✓ Correct answer!
+                </div>
+            `;
+
+        }
+
+        else {
+
+            questionBox.classList.add("wrong");
+
+            const correctText = answerData.answers[0];
+
+            const displayUserAnswer =
+                userAnswer === ""
+                ? "Not answered"
+                : userAnswer.toUpperCase();
+
+            feedback.innerHTML = `
+
+                <div class="wrong-text">
+                    ✗ Your answer:
+                    ${escapeHTML(displayUserAnswer)}
+                </div>
+
+                <div class="evidence-box">
+
+                    <div class="correct-text">
+                        ✓ Correct answer:
+                        ${escapeHTML(correctText.toUpperCase())}
+                    </div>
+
+                    <div class="evidence-title"
+                         style="margin-top:12px;">
+                        📖 Evidence from the passage:
+                    </div>
+
+                    <div class="evidence-text">
+                        "${escapeHTML(answerData.evidence)}"
+                    </div>
+
+                    <div class="explanation">
+                        <b>Explanation:</b>
+                        ${escapeHTML(answerData.explanation)}
+                    </div>
+
+                </div>
+            `;
+
+        }
+
+
+        questionBox.querySelectorAll("input,select").forEach(input => {
+
+            input.disabled = true;
+
+        });
+
+    }
+
+
+    /* FINAL RESULT */
+
+    const percentage = Math.round((score / 13) * 100);
+
+    document.getElementById("result").style.display = "block";
+
+    document.getElementById("score").innerText =
+        score + " / 13";
+
+    document.getElementById("percentage").innerText =
+        "Your score: " + percentage + "%";
+
+    document.getElementById("answered").innerText =
+        "Answered: " + answeredCount + " / 13";
+
+    document.getElementById("progressFill").style.width =
+        percentage + "%";
+
+
+    let message = "";
+
+    if(score === 13) {
+
+        message = "Excellent! All answers are correct!";
+
+    }
+
+    else if(score >= 10) {
+
+        message = "Very good! Keep practising.";
+
+    }
+
+    else if(score >= 7) {
+
+        message = "Good job! Review your mistakes.";
+
+    }
+
+    else if(score >= 5) {
+
+        message = "Not bad! Keep improving.";
+
+    }
+
+    else {
+
+        message = "Keep practising. Read the explanations carefully.";
+
+    }
+
+
+    document.getElementById("result-message").innerText =
+        message;
+
+
+    document.getElementById("topSubmit").disabled = true;
+
+    document.getElementById("bottomSubmit").disabled = true;
+
+
+    document.getElementById("result").scrollIntoView({
+
+        behavior: "smooth",
+
+        block: "center"
+
+    });
+
+}
+
+
+/* =================================
+   RESET TEST
+================================= */
+
+function resetTest() {
+
+    const confirmation = confirm(
+        "Do you want to start the test again?\n\n" +
+        "All your answers will be deleted."
+    );
+
+    if(confirmation) {
+
+        location.reload();
+
+    }
+
+}
+
+
+/* =================================
+   DARK / LIGHT MODE
+================================= */
+
+function applyTheme(theme) {
+
+    if(theme === "dark") {
+
+        document.body.classList.add("dark");
+
+        document.getElementById("themeBtn").innerText = "☀️";
+
+    }
+
+    else {
+
+        document.body.classList.remove("dark");
+
+        document.getElementById("themeBtn").innerText = "🌙";
+
+    }
+
+}
+
+
+function toggleTheme() {
+
+    const isDark =
+        document.body.classList.contains("dark");
+
+    const newTheme = isDark ? "light" : "dark";
+
+    localStorage.setItem("ieltsTheme",newTheme);
+
+    applyTheme(newTheme);
+
+}
+
+
+applyTheme(localStorage.getItem("ieltsTheme") || "light");
+
+</script>
+
+</body>
+</html>
