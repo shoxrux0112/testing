@@ -1,0 +1,895 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Abdukhamidov Shoxruxbek | IELTS Listening</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #172033;
+    transition: 0.3s;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(120deg, #071a3b, #123d75);
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    background: white;
+    color: #123d75;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.brand h2 {
+    margin: 0;
+    font-size: 19px;
+}
+
+.brand p {
+    margin: 5px 0 0;
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+button {
+    border: none;
+    padding: 11px 17px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.85;
+    transform: translateY(-1px);
+}
+
+.submit-btn {
+    background: #16a34a;
+    color: white;
+}
+
+.theme-btn {
+    background: #ffffff25;
+    color: white;
+}
+
+/* MAIN */
+
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 18px;
+}
+
+.test-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 20px #0000000c;
+}
+
+.test-title {
+    margin-top: 0;
+    color: #123d75;
+}
+
+.instructions {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 14px;
+    border-radius: 7px;
+    margin: 18px 0;
+    line-height: 1.7;
+}
+
+/* AUDIO */
+
+.audio-box {
+    background: #f8fafc;
+    border: 1px solid #dbe3ee;
+    border-radius: 10px;
+    padding: 18px;
+    margin: 20px 0;
+}
+
+audio {
+    width: 100%;
+    margin-top: 12px;
+}
+
+/* QUESTIONS */
+
+.section-title {
+    color: #123d75;
+    border-bottom: 2px solid #dbeafe;
+    padding-bottom: 10px;
+    margin-top: 28px;
+}
+
+.question-group {
+    margin: 22px 0;
+}
+
+.question-group h3 {
+    color: #334155;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.question {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    line-height: 1.7;
+}
+
+.q-number {
+    font-weight: bold;
+    color: #123d75;
+    min-width: 28px;
+}
+
+.question input {
+    width: 180px;
+    max-width: 100%;
+    padding: 9px 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+.question input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px #2563eb20;
+}
+
+.feedback {
+    display: none;
+    width: 100%;
+    padding: 11px;
+    border-radius: 7px;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.correct {
+    border: 1px solid #16a34a !important;
+    background: #f0fdf4;
+}
+
+.wrong {
+    border: 1px solid #dc2626 !important;
+    background: #fef2f2;
+}
+
+.feedback.correct-feedback {
+    display: block;
+    background: #dcfce7;
+    color: #166534;
+}
+
+.feedback.wrong-feedback {
+    display: block;
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.evidence {
+    display: block;
+    margin-top: 8px;
+    font-style: italic;
+    color: #475569;
+    line-height: 1.6;
+}
+
+/* RESULT */
+
+.result {
+    display: none;
+    margin-top: 25px;
+    padding: 22px;
+    border-radius: 12px;
+    background: #eff6ff;
+    text-align: center;
+}
+
+.result h2 {
+    color: #123d75;
+    margin-top: 0;
+}
+
+.result-score {
+    font-size: 36px;
+    font-weight: bold;
+    color: #16a34a;
+}
+
+.bottom-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.reset-btn {
+    background: #64748b;
+    color: white;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* DARK MODE */
+
+body.dark {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+body.dark .test-card {
+    background: #1e293b;
+    box-shadow: none;
+}
+
+body.dark .test-title,
+body.dark .section-title,
+body.dark .result h2 {
+    color: #93c5fd;
+}
+
+body.dark .instructions,
+body.dark .audio-box,
+body.dark .result {
+    background: #26364d;
+    color: #e2e8f0;
+}
+
+body.dark .question {
+    border-color: #475569;
+}
+
+body.dark .question input {
+    background: #0f172a;
+    color: white;
+    border-color: #64748b;
+}
+
+body.dark .question-group h3 {
+    color: #cbd5e1;
+}
+
+body.dark .evidence {
+    color: #cbd5e1;
+}
+
+body.dark footer {
+    color: #94a3b8;
+}
+
+/* MOBILE */
+
+@media(max-width: 600px) {
+    header {
+        padding: 15px;
+    }
+
+    .brand h2 {
+        font-size: 16px;
+    }
+
+    .container {
+        margin: 15px auto;
+        padding: 0 10px;
+    }
+
+    .test-card {
+        padding: 17px;
+    }
+
+    .question {
+        align-items: flex-start;
+    }
+
+    .question input {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="brand">
+        <div class="logo">AS</div>
+
+        <div>
+            <h2>Abdukhamidov Shoxruxbek</h2>
+            <p>IELTS Listening Practice</p>
+        </div>
+    </div>
+
+    <div class="header-right">
+        <button class="theme-btn" onclick="toggleTheme()">
+            🌙 Theme
+        </button>
+
+        <button class="submit-btn" onclick="submitTest()">
+            Submit Test
+        </button>
+    </div>
+
+</header>
+
+
+<div class="container">
+
+<div class="test-card">
+
+    <h2 class="test-title">
+        IELTS Listening – Part 4
+    </h2>
+
+    <h3>The Challenges of Living in Space</h3>
+
+    <div class="instructions">
+        <strong>Questions 31–40</strong><br>
+        Complete the notes below.<br><br>
+
+        <strong>Write ONE WORD ONLY for each answer.</strong>
+    </div>
+
+
+    <!-- AUDIO -->
+
+    <div class="audio-box">
+
+        <strong>🎧 Listening Audio – Part 4</strong>
+
+        <audio controls>
+            <source src="living.wav" type="audio/wav">
+            Your browser does not support the audio element.
+        </audio>
+
+        <p style="font-size:13px;color:#64748b;">
+            Audio file: living.wav
+        </p>
+
+    </div>
+
+
+    <h2 class="section-title">
+        The Challenges of Living in Space
+    </h2>
+
+
+    <!-- QUESTIONS 31-35 -->
+
+    <div class="question-group">
+
+        <h3>Living on the International Space Station (ISS)</h3>
+
+        <p>
+            Astronauts spend months in microgravity, so:
+        </p>
+
+        <div class="question" id="box31">
+            <span class="q-number">31.</span>
+
+            Their blood moves to the head and
+
+            <input type="text" id="q31" placeholder="Your answer">
+
+            <div class="feedback" id="f31"></div>
+        </div>
+
+
+        <div class="question" id="box32">
+            <span class="q-number">32.</span>
+
+            They lose minerals such as
+
+            <input type="text" id="q32" placeholder="Your answer">
+
+            <div class="feedback" id="f32"></div>
+        </div>
+
+
+        <div class="question" id="box33">
+            <span class="q-number">33.</span>
+
+            They have to exercise 2.5 hours to avoid
+
+            <input type="text" id="q33" placeholder="Your answer">
+
+            loss.
+
+            <div class="feedback" id="f33"></div>
+        </div>
+
+
+        <div class="question" id="box34">
+            <span class="q-number">34.</span>
+
+            They may suffer from poor
+
+            <input type="text" id="q34" placeholder="Your answer">
+
+            back on Earth.
+
+            <div class="feedback" id="f34"></div>
+        </div>
+
+
+        <div class="question" id="box35">
+            <span class="q-number">35.</span>
+
+            NASA continues to improve ways to recycle water, including
+
+            <input type="text" id="q35" placeholder="Your answer">
+
+            .
+
+            <div class="feedback" id="f35"></div>
+        </div>
+
+    </div>
+
+
+    <!-- QUESTIONS 36-40 -->
+
+    <div class="question-group">
+
+        <h3>Building on the moon or Mars</h3>
+
+        <p>
+            Engineers and architects must either use materials which:
+        </p>
+
+
+        <div class="question" id="box36">
+            <span class="q-number">36.</span>
+
+            Are
+
+            <input type="text" id="q36" placeholder="Your answer">
+
+            enough for transport.
+
+            <div class="feedback" id="f36"></div>
+        </div>
+
+
+        <p>
+            Rocks and minerals could be used to make metal, brick and possibly:
+        </p>
+
+
+        <div class="question" id="box37">
+            <span class="q-number">37.</span>
+
+            <input type="text" id="q37" placeholder="Your answer">
+
+            for buildings.
+
+            <div class="feedback" id="f37"></div>
+        </div>
+
+
+        <div class="question" id="box38">
+            <span class="q-number">38.</span>
+
+            NASA still needs to find a way to make large
+
+            <input type="text" id="q38" placeholder="Your answer">
+
+            .
+
+            <div class="feedback" id="f38"></div>
+        </div>
+
+
+        <p>
+            People could use virtual reality:
+        </p>
+
+
+        <div class="question" id="box39">
+            <span class="q-number">39.</span>
+
+            To visit places like a
+
+            <input type="text" id="q39" placeholder="Your answer">
+
+            .
+
+            <div class="feedback" id="f39"></div>
+        </div>
+
+
+        <div class="question" id="box40">
+            <span class="q-number">40.</span>
+
+            To get a new
+
+            <input type="text" id="q40" placeholder="Your answer">
+
+            .
+
+            <div class="feedback" id="f40"></div>
+        </div>
+
+    </div>
+
+
+    <!-- BUTTONS -->
+
+    <div class="bottom-buttons">
+
+        <button class="submit-btn" onclick="submitTest()">
+            Submit Test
+        </button>
+
+        <button class="reset-btn" onclick="resetTest()">
+            Reset Answers
+        </button>
+
+    </div>
+
+
+    <!-- RESULT -->
+
+    <div class="result" id="result">
+
+        <h2>Test Results</h2>
+
+        <div class="result-score" id="score">
+            0/10
+        </div>
+
+        <p id="percentage">0%</p>
+
+        <p id="result-message"></p>
+
+    </div>
+
+</div>
+</div>
+
+
+<footer>
+    © 2026 Abdukhamidov Shoxruxbek | IELTS Listening Practice
+</footer>
+
+
+<script>
+
+// CORRECT ANSWERS
+
+const answers = {
+
+    31: {
+        answer: "chest",
+        evidence: "In space, blood goes to your head and chest. Astronauts have to be careful about their blood pressure."
+    },
+
+    32: {
+        answer: "calcium",
+        evidence: "The amount of calcium inside your bones begins to decrease, so the bones become weaker."
+    },
+
+    33: {
+        answer: "muscle",
+        evidence: "If astronauts don't exercise, their muscle begins to waste."
+    },
+
+    34: {
+        answer: "vision",
+        evidence: "When astronauts return to Earth, they may not see clearly. Their vision can be permanently affected."
+    },
+
+    35: {
+        answer: "sweat",
+        evidence: "Even the sweat that the astronauts produce is recycled."
+    },
+
+    36: {
+        answer: "light",
+        evidence: "Materials need to be as light as possible because transporting materials into space is expensive."
+    },
+
+    37: {
+        answer: "paint",
+        evidence: "Some engineers suggest that rocks and minerals could also produce paint."
+    },
+
+    38: {
+        answer: "windows",
+        evidence: "NASA still needs to increase the size of the windows on the ISS."
+    },
+
+    39: {
+        answer: "museum",
+        evidence: "Virtual reality could allow people to walk around a museum and see all the exhibits."
+    },
+
+    40: {
+        answer: "qualification",
+        evidence: "People could continue their education by studying for a qualification."
+    }
+
+};
+
+
+// NORMALIZE ANSWERS
+
+function normalizeAnswer(value) {
+
+    return value
+        .trim()
+        .toLowerCase()
+        .replace(/[.,!?;:]/g, "")
+        .replace(/\s+/g, " ");
+
+}
+
+
+// SUBMIT TEST
+
+let submitted = false;
+
+function submitTest() {
+
+    if (submitted) {
+
+        alert("Your answers have already been checked. Press Reset Answers to try again.");
+
+        return;
+    }
+
+    const confirmation = confirm(
+        "Are you sure you want to finish the test and check your answers?"
+    );
+
+    if (confirmation) {
+
+        checkAnswers();
+
+    }
+
+}
+
+
+// CHECK ANSWERS
+
+function checkAnswers() {
+
+    if (submitted) return;
+
+    submitted = true;
+
+    let score = 0;
+
+    for (let i = 31; i <= 40; i++) {
+
+        const input = document.getElementById("q" + i);
+
+        const feedback = document.getElementById("f" + i);
+
+        const box = document.getElementById("box" + i);
+
+        const userAnswer = normalizeAnswer(input.value);
+
+        const correctAnswer = normalizeAnswer(answers[i].answer);
+
+        input.disabled = true;
+
+        box.classList.remove("correct", "wrong");
+
+
+        if (userAnswer === correctAnswer) {
+
+            score++;
+
+            box.classList.add("correct");
+
+            feedback.className = "feedback correct-feedback";
+
+            feedback.innerHTML =
+                "✓ Correct! Your answer: <strong>" +
+                answers[i].answer +
+                "</strong>";
+
+        } else {
+
+            box.classList.add("wrong");
+
+            feedback.className = "feedback wrong-feedback";
+
+            feedback.innerHTML =
+
+                "✗ Incorrect!<br>" +
+
+                "Your answer: <strong>" +
+                (input.value.trim() || "No answer") +
+                "</strong><br>" +
+
+                "Correct answer: <strong>" +
+                answers[i].answer +
+                "</strong>" +
+
+                '<span class="evidence">📖 Transcript evidence: "' +
+                answers[i].evidence +
+                '"</span>';
+
+        }
+
+    }
+
+
+    // RESULT
+
+    const percentage = score * 10;
+
+    document.getElementById("score").textContent =
+        score + "/10";
+
+    document.getElementById("percentage").textContent =
+        "Your result: " + percentage + "%";
+
+
+    let message = "";
+
+    if (score >= 9) {
+
+        message = "Excellent! Outstanding performance!";
+
+    } else if (score >= 7) {
+
+        message = "Very good! Keep practising.";
+
+    } else if (score >= 5) {
+
+        message = "Good effort! You can improve.";
+
+    } else {
+
+        message = "Keep practising. Try again!";
+
+    }
+
+
+    document.getElementById("result-message").textContent =
+        message;
+
+    document.getElementById("result").style.display = "block";
+
+
+    document.getElementById("result").scrollIntoView({
+
+        behavior: "smooth",
+
+        block: "center"
+
+    });
+
+}
+
+
+// RESET TEST
+
+function resetTest() {
+
+    const confirmation = confirm(
+        "Do you want to restart the test? All your answers will be cleared."
+    );
+
+    if (!confirmation) return;
+
+
+    submitted = false;
+
+
+    for (let i = 31; i <= 40; i++) {
+
+        const input = document.getElementById("q" + i);
+
+        const feedback = document.getElementById("f" + i);
+
+        const box = document.getElementById("box" + i);
+
+
+        input.value = "";
+
+        input.disabled = false;
+
+        box.classList.remove("correct", "wrong");
+
+        feedback.className = "feedback";
+
+        feedback.innerHTML = "";
+
+    }
+
+
+    document.getElementById("result").style.display = "none";
+
+    window.scrollTo({
+
+        top: 0,
+
+        behavior: "smooth"
+
+    });
+
+}
+
+
+// DARK / LIGHT THEME
+
+function toggleTheme() {
+
+    document.body.classList.toggle("dark");
+
+}
+
+</script>
+
+</body>
+</html>
