@@ -1,0 +1,962 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdukhamidov Shoxruxbek | IELTS Listening</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --body-bg: #eeeeee;
+    --paper-bg: #ffffff;
+    --text: #202938;
+    --muted: #667085;
+    --header-bg: linear-gradient(120deg, #071a3b, #123d75);
+    --border: #dce2eb;
+    --input-bg: #ffffff;
+    --question-bg: #f7f9fc;
+    --blue: #1764c0;
+    --blue-hover: #0d4e9c;
+    --green-bg: #e7f8ed;
+    --green-text: #137333;
+    --red-bg: #fdeaea;
+    --red-text: #c62828;
+    --shadow: 0 5px 22px rgba(0,0,0,0.08);
+}
+
+body.dark {
+    --body-bg: #101827;
+    --paper-bg: #1b2638;
+    --text: #edf2fa;
+    --muted: #aab6c8;
+    --header-bg: linear-gradient(120deg, #080e1b, #142b4c);
+    --border: #35445b;
+    --input-bg: #111c2d;
+    --question-bg: #202e43;
+    --blue: #397fda;
+    --blue-hover: #2868bb;
+    --green-bg: #173c2b;
+    --green-text: #79dfa0;
+    --red-bg: #482526;
+    --red-text: #ff9999;
+    --shadow: 0 5px 22px rgba(0,0,0,0.25);
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--body-bg);
+    color: var(--text);
+    line-height: 1.6;
+    transition: 0.25s;
+}
+
+/* HEADER */
+
+header {
+    background: var(--header-bg);
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    border: 2px solid white;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.brand h1 {
+    font-size: 19px;
+    letter-spacing: 0.5px;
+}
+
+.brand p {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.theme-btn,
+.submit-top {
+    border: none;
+    border-radius: 9px;
+    padding: 11px 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.theme-btn {
+    background: rgba(255,255,255,0.12);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+.submit-top {
+    background: white;
+    color: #123d75;
+}
+
+.theme-btn:hover {
+    background: rgba(255,255,255,0.23);
+}
+
+.submit-top:hover {
+    background: #e5efff;
+}
+
+/* MAIN */
+
+.container {
+    max-width: 1100px;
+    margin: 28px auto;
+    padding: 0 15px;
+}
+
+.paper {
+    background: var(--paper-bg);
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: var(--shadow);
+}
+
+.test-heading {
+    text-align: center;
+    margin-bottom: 24px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+}
+
+.test-heading h2 {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.test-heading p {
+    color: var(--muted);
+}
+
+.section-label {
+    display: inline-block;
+    background: var(--blue);
+    color: white;
+    padding: 5px 13px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* AUDIO */
+
+.audio-section {
+    background: var(--question-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 25px;
+}
+
+.audio-section h3 {
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+audio {
+    width: 100%;
+    margin-top: 5px;
+}
+
+/* INSTRUCTIONS */
+
+.instructions {
+    background: var(--question-bg);
+    border-left: 4px solid var(--blue);
+    padding: 15px 18px;
+    border-radius: 7px;
+    margin-bottom: 22px;
+}
+
+.instructions strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* NOTES */
+
+.notes-title {
+    text-align: center;
+    font-size: 21px;
+    margin: 18px 0 5px;
+}
+
+.notes-subtitle {
+    text-align: center;
+    color: var(--muted);
+    margin-bottom: 22px;
+}
+
+.notes-box {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+    background: var(--paper-bg);
+}
+
+.notes-box h3 {
+    color: var(--blue);
+    font-size: 19px;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+}
+
+.notes-box ul {
+    list-style: none;
+}
+
+.notes-box li {
+    margin-bottom: 17px;
+    line-height: 2;
+}
+
+.notes-box li:last-child {
+    margin-bottom: 0;
+}
+
+.answer-input {
+    display: inline-block;
+    width: 170px;
+    max-width: 100%;
+    border: 1px solid var(--border);
+    background: var(--input-bg);
+    color: var(--text);
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-size: 15px;
+    margin: 3px 4px;
+    outline: none;
+}
+
+.answer-input:focus {
+    border: 2px solid var(--blue);
+}
+
+.question-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--blue);
+    color: white;
+    width: 27px;
+    height: 27px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+/* FEEDBACK */
+
+.answer-input.correct {
+    border: 2px solid #22a45a;
+    background: var(--green-bg);
+    color: var(--green-text);
+}
+
+.answer-input.wrong {
+    border: 2px solid #e04444;
+    background: var(--red-bg);
+    color: var(--red-text);
+}
+
+.feedback {
+    display: block;
+    margin: 5px 0 0 35px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.correct-text {
+    color: var(--green-text);
+}
+
+.wrong-text {
+    color: var(--red-text);
+}
+
+/* BUTTONS */
+
+.bottom-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.action-btn {
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.submit-btn {
+    background: var(--blue);
+    color: white;
+}
+
+.submit-btn:hover {
+    background: var(--blue-hover);
+}
+
+.clear-btn {
+    background: #697586;
+    color: white;
+}
+
+.clear-btn:hover {
+    background: #4c5868;
+}
+
+/* RESULT */
+
+.result {
+    display: none;
+    margin-top: 25px;
+    padding: 22px;
+    border-radius: 10px;
+    background: var(--question-bg);
+    border: 1px solid var(--border);
+    text-align: center;
+}
+
+.result h2 {
+    margin-bottom: 8px;
+}
+
+.score {
+    font-size: 34px;
+    color: var(--blue);
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.result p {
+    color: var(--muted);
+}
+
+footer {
+    text-align: center;
+    color: var(--muted);
+    padding: 22px 10px;
+    font-size: 13px;
+}
+
+/* MOBILE */
+
+@media(max-width: 650px) {
+    header {
+        padding: 15px;
+    }
+
+    .brand h1 {
+        font-size: 15px;
+    }
+
+    .logo {
+        width: 42px;
+        height: 42px;
+    }
+
+    .paper {
+        padding: 17px;
+    }
+
+    .test-heading h2 {
+        font-size: 21px;
+    }
+
+    .notes-box {
+        padding: 15px;
+    }
+
+    .answer-input {
+        width: 135px;
+    }
+
+    .notes-box li {
+        line-height: 2.1;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        <div class="logo">AS</div>
+        <div>
+            <h1>ABDUKHAMIDOV SHOXRUXBEK</h1>
+            <p>IELTS LISTENING PRACTICE</p>
+        </div>
+    </div>
+
+    <div class="header-actions">
+        <button class="theme-btn" id="themeBtn"
+                onclick="toggleTheme()">
+            🌙 Tungi rejim
+        </button>
+
+        <button class="submit-top" onclick="submitTest()">
+            Submit Test
+        </button>
+    </div>
+</header>
+
+<div class="container">
+<div class="paper">
+
+    <div class="test-heading">
+        <span class="section-label">LISTENING PRACTICE</span>
+        <h2>Questions 1–10</h2>
+        <p>Note Completion</p>
+    </div>
+
+    <!-- AUDIO -->
+
+    <div class="audio-section">
+        <h3>🎧 Listening Audio</h3>
+
+        <audio controls>
+            <source src="shortfilm.wav" type="audio/wav">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+    <!-- INSTRUCTIONS -->
+
+    <div class="instructions">
+        <strong>Questions 1–10</strong>
+        Complete the notes below.
+
+        <br><br>
+
+        Write <strong>ONE WORD AND / OR A NUMBER</strong>
+        for each answer.
+    </div>
+
+    <!-- QUESTIONS -->
+
+    <div class="notes-box">
+
+        <h2 class="notes-title">Short Film Competition</h2>
+
+        <p class="notes-subtitle">
+            Complete the notes using the recording.
+        </p>
+
+        <!-- RULES -->
+
+        <h3>Rules</h3>
+
+        <ul>
+
+            <li>
+                The film must be no more than 20 minutes long.
+                <br>
+                Submitted before Wednesday,
+
+                <span class="question-number">1</span>
+
+                <input class="answer-input" id="q1"
+                       type="text" placeholder="Your answer"
+                       autocomplete="off">
+
+                <span class="feedback" id="f1"></span>
+            </li>
+
+            <li>
+                Don't use any
+
+                <span class="question-number">2</span>
+
+                <input class="answer-input" id="q2"
+                       type="text" placeholder="Your answer"
+                       autocomplete="off">
+
+                with experience.
+
+                <span class="feedback" id="f2"></span>
+            </li>
+
+            <li>
+                For the film, it's necessary to include
+                a child or
+
+                <span class="question-number">3</span>
+
+                <input class="answer-input" id="q3"
+                       type="text" placeholder="Your answer"
+                       autocomplete="off">
+
+                this year.
+
+                <span class="feedback" id="f3"></span>
+            </li>
+
+            <li>
+                Get permission for any
+
+                <span class="question-number">4</span>
+
+                <input class="answer-input" id="q4"
+                       type="text" placeholder="Your answer"
+                       autocomplete="off">
+
+                used.
+
+                <span class="feedback" id="f4"></span>
+            </li>
+
+            <li>
+                Check that English
+
+                <span class="question-number">5</span>
+
+                <input class="answer-input" id="q5"
+                       type="text" placeholder="Your answer"
+                       autocomplete="off">
+
+                contain no mistakes.
+
+                <span class="feedback" id="f5"></span>
+            </li>
+
+        </ul>
+
+        <!-- ADVICE -->
+
+        <div style="margin-top:25px;">
+            <h3>Advice</h3>
+        </div>
+
+        <ul>
+
+            <li>
+                Focus on the
+
+                <span class="question-number">6</span>
+
+                <input class="answer-input" id="q6"
+                       type="text" placeholder="Your answer"
+                       autocomplete="off">
+
+                before doing anything else.
+
+                <span class="feedback" id="f6"></span>
+            </li>
+
+            <li>
+                Stick to a few characters and locations.
+            </li>
+
+            <li>
+                Avoid making a
+
+                <span class="question-number">7</span>
+
+                <input class="answer-input" id="q7"
+                       type="text" placeholder="Your answer"
+                       autocomplete="off">
+
+                because not all the judges will like it.
+
+                <span class="feedback" id="f7"></span>
+            </li>
+
+        </ul>
+
+        <!-- LAST YEAR -->
+
+        <div style="margin-top:25px;">
+            <h3>Last year's competition</h3>
+        </div>
+
+        <ul>
+
+            <li>
+                The winner was Greg
+
+                <span class="question-number">8</span>
+
+                <input class="answer-input" id="q8"
+                       type="text" placeholder="Your answer"
+                       autocomplete="off">
+
+                <span class="feedback" id="f8"></span>
+            </li>
+
+            <li>
+                The title of Greg's film was
+
+                <span class="question-number">9</span>
+
+                <input class="answer-input" id="q9"
+                       type="text" placeholder="Your answer"
+                       autocomplete="off">
+
+                <span class="feedback" id="f9"></span>
+            </li>
+
+        </ul>
+
+        <!-- PRIZES -->
+
+        <div style="margin-top:25px;">
+            <h3>Prizes</h3>
+        </div>
+
+        <ul>
+
+            <li>
+                Winners receive between $500 and $2000.
+            </li>
+
+            <li>
+                The best films are shown in the
+
+                <span class="question-number">10</span>
+
+                <input class="answer-input" id="q10"
+                       type="text" placeholder="Your answer"
+                       autocomplete="off">
+
+                Theatre.
+
+                <span class="feedback" id="f10"></span>
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- BUTTONS -->
+
+    <div class="bottom-buttons">
+
+        <button class="action-btn submit-btn"
+                onclick="submitTest()">
+            Submit Test
+        </button>
+
+        <button class="action-btn clear-btn"
+                onclick="clearTest()">
+            Clear Answers
+        </button>
+
+    </div>
+
+    <!-- RESULT -->
+
+    <div class="result" id="result">
+
+        <h2>Test Result</h2>
+
+        <div class="score" id="score">0 / 10</div>
+
+        <h3 id="percentage">0%</h3>
+
+        <p id="resultMessage"></p>
+
+    </div>
+
+</div>
+</div>
+
+<footer>
+    © 2026 Abdukhamidov Shoxruxbek | IELTS Listening Practice
+</footer>
+
+<script>
+
+/* CORRECT ANSWERS */
+
+const correctAnswers = {
+    1: ["15th May", "15 May", "May 15th", "May 15"],
+    2: ["actors"],
+    3: ["animal"],
+    4: ["music"],
+    5: ["subtitles"],
+    6: ["script"],
+    7: ["comedy"],
+    8: ["Hyslop"],
+    9: ["Imagine"],
+    10: ["Bridge"]
+};
+
+
+/* THEME: LIGHT / DARK */
+
+function applyTheme(theme) {
+
+    if (theme === "dark") {
+
+        document.body.classList.add("dark");
+
+        document.getElementById("themeBtn").textContent =
+            "☀️ Kunduzgi rejim";
+
+    } else {
+
+        document.body.classList.remove("dark");
+
+        document.getElementById("themeBtn").textContent =
+            "🌙 Tungi rejim";
+    }
+}
+
+function toggleTheme() {
+
+    const isDark =
+        document.body.classList.contains("dark");
+
+    const newTheme = isDark ? "light" : "dark";
+
+    localStorage.setItem("ieltsTheme", newTheme);
+
+    applyTheme(newTheme);
+}
+
+
+/* LOAD SAVED THEME */
+
+const savedTheme =
+    localStorage.getItem("ieltsTheme") || "light";
+
+applyTheme(savedTheme);
+
+
+/* NORMALIZE ANSWER */
+
+function normalizeAnswer(answer) {
+
+    return answer
+        .trim()
+        .toLowerCase()
+        .replace(/[.,!?]/g, "")
+        .replace(/\s+/g, " ");
+}
+
+
+/* CHECK ANSWER */
+
+function checkAnswer(questionNumber, userAnswer) {
+
+    const acceptedAnswers = correctAnswers[questionNumber];
+
+    const normalizedUserAnswer =
+        normalizeAnswer(userAnswer);
+
+    return acceptedAnswers.some(answer =>
+        normalizeAnswer(answer) === normalizedUserAnswer
+    );
+}
+
+
+/* SUBMIT TEST */
+
+function submitTest() {
+
+    const confirmation = confirm(
+        "Testni yakunlashni xohlaysizmi?\n\n" +
+        "YES tugmasini bossangiz, javoblaringiz tekshiriladi."
+    );
+
+    if (!confirmation) {
+        return;
+    }
+
+    let score = 0;
+    let unanswered = 0;
+
+    for (let i = 1; i <= 10; i++) {
+
+        const input = document.getElementById("q" + i);
+
+        const feedback = document.getElementById("f" + i);
+
+        const userAnswer = input.value;
+
+        const acceptedAnswers = correctAnswers[i];
+
+        input.classList.remove("correct", "wrong");
+
+        feedback.className = "feedback";
+
+        if (normalizeAnswer(userAnswer) === "") {
+
+            unanswered++;
+
+            input.classList.add("wrong");
+
+            feedback.textContent =
+                "✗ No answer. Correct answer: " +
+                acceptedAnswers[0];
+
+            feedback.classList.add("wrong-text");
+
+        }
+
+        else if (checkAnswer(i, userAnswer)) {
+
+            score++;
+
+            input.classList.add("correct");
+
+            feedback.textContent = "✓ Correct";
+
+            feedback.classList.add("correct-text");
+
+        }
+
+        else {
+
+            input.classList.add("wrong");
+
+            feedback.textContent =
+                "✗ Incorrect. Correct answer: " +
+                acceptedAnswers[0];
+
+            feedback.classList.add("wrong-text");
+        }
+
+    }
+
+
+    /* CALCULATE RESULT */
+
+    const percentage = Math.round((score / 10) * 100);
+
+    document.getElementById("score").textContent =
+        score + " / 10";
+
+    document.getElementById("percentage").textContent =
+        percentage + "%";
+
+
+    /* RESULT MESSAGE */
+
+    let message = "";
+
+    if (score === 10) {
+
+        message = "Excellent! All answers are correct.";
+
+    } else if (score >= 7) {
+
+        message = "Very good! Keep practising.";
+
+    } else if (score >= 5) {
+
+        message = "Good effort! Review your mistakes.";
+
+    } else {
+
+        message = "Keep practising. You can improve!";
+    }
+
+    message += " Unanswered questions: " + unanswered + ".";
+
+    document.getElementById("resultMessage").textContent =
+        message;
+
+
+    /* SHOW RESULT */
+
+    const resultBox = document.getElementById("result");
+
+    resultBox.style.display = "block";
+
+    resultBox.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+}
+
+
+/* CLEAR TEST */
+
+function clearTest() {
+
+    const confirmation = confirm(
+        "Barcha javoblarni o'chirmoqchimisiz?"
+    );
+
+    if (!confirmation) {
+        return;
+    }
+
+    for (let i = 1; i <= 10; i++) {
+
+        const input = document.getElementById("q" + i);
+
+        const feedback = document.getElementById("f" + i);
+
+        input.value = "";
+
+        input.classList.remove("correct", "wrong");
+
+        feedback.textContent = "";
+
+        feedback.className = "feedback";
+    }
+
+    document.getElementById("result").style.display = "none";
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
+
+</script>
+
+</body>
+</html>
