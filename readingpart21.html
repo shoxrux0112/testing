@@ -1,0 +1,871 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdukhamidov Shoxruxbek | IELTS Reading</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #172033;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: linear-gradient(120deg, #071a3b, #123d75);
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 3px 12px #0002;
+}
+
+.brand h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.brand p {
+    margin: 5px 0 0;
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#timer {
+    font-size: 21px;
+    font-weight: bold;
+    background: #ffffff20;
+    padding: 9px 15px;
+    border-radius: 8px;
+}
+
+#timer.warning {
+    background: #dc2626;
+}
+
+button {
+    border: none;
+    padding: 11px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.submit-btn {
+    background: #16a34a;
+    color: white;
+}
+
+.submit-btn:hover {
+    background: #15803d;
+}
+
+.reset-btn {
+    background: #64748b;
+    color: white;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1600px;
+    margin: auto;
+    align-items: start;
+}
+
+.panel {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 2px 12px #0000000c;
+    min-width: 0;
+}
+
+.passage-panel {
+    line-height: 1.75;
+}
+
+.panel h2 {
+    color: #123d75;
+    margin-top: 0;
+}
+
+.passage-title {
+    text-align: center;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.passage-section {
+    margin-bottom: 22px;
+}
+
+.passage-section h3 {
+    margin-bottom: 5px;
+    color: #123d75;
+}
+
+.question-section {
+    margin-bottom: 28px;
+}
+
+.question-section h3 {
+    color: #123d75;
+    border-bottom: 2px solid #dbeafe;
+    padding-bottom: 9px;
+}
+
+.instruction {
+    color: #475569;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.question {
+    padding: 13px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    background: #fff;
+}
+
+.question p {
+    margin: 0 0 10px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.question select,
+.question input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    background: white;
+}
+
+.question select:focus,
+.question input:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #2563eb;
+}
+
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.options label {
+    cursor: pointer;
+    font-weight: normal;
+}
+
+.options input {
+    width: auto;
+    margin-right: 5px;
+}
+
+.correct {
+    border: 2px solid #16a34a !important;
+    background: #f0fdf4 !important;
+}
+
+.wrong {
+    border: 2px solid #dc2626 !important;
+    background: #fef2f2 !important;
+}
+
+.feedback {
+    display: none;
+    margin-top: 12px;
+    padding: 12px;
+    border-radius: 7px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.feedback.correct-feedback {
+    display: block;
+    background: #dcfce7;
+    border-left: 4px solid #16a34a;
+}
+
+.feedback.wrong-feedback {
+    display: block;
+    background: #fee2e2;
+    border-left: 4px solid #dc2626;
+}
+
+.feedback strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.result {
+    display: none;
+    margin-top: 25px;
+    padding: 22px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.result h2 {
+    margin-top: 0;
+}
+
+.score {
+    font-size: 34px;
+    font-weight: bold;
+    color: #123d75;
+}
+
+.progress {
+    height: 12px;
+    background: #dbeafe;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 15px;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0;
+    background: #16a34a;
+    transition: width .4s;
+}
+
+.bottom-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+@media(max-width: 900px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .header-right {
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .brand h2 {
+        font-size: 17px;
+    }
+
+    main {
+        padding: 10px;
+        gap: 12px;
+    }
+
+    .panel {
+        padding: 16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        <h2>📖 Abdukhamidov Shoxruxbek</h2>
+        <p>IELTS Reading Practice</p>
+    </div>
+
+    <div class="header-right">
+        <div id="timer">20:00</div>
+        <button class="submit-btn" onclick="submitTest()">Submit Test</button>
+    </div>
+</header>
+
+<main>
+
+<!-- PASSAGE -->
+<section class="panel passage-panel">
+
+    <h2 class="passage-title">The Truth about Lying</h2>
+
+    <div class="passage-section">
+        <h3>Paragraph A</h3>
+        <p>
+            An area of scientific study that caught the public imagination during the 1970s involved a gorilla called Koko. Animal psychologist Francine Patterson claimed to have taught Koko a simplified form of American Sign Language, and through signing, Koko could apparently communicate basic ideas such as ‘food’ and ‘more’, as well as concepts such as ‘good’ and ‘sorry’. But Koko also used signs to blame other people for damage she had caused herself. While today there is some dispute about whether Koko truly understood the meaning of all the signs she made, Professor Karen Goodger believes she was certainly capable of dishonesty. ‘People use words to lie, but for animals with higher brain functions, there’s also a higher probability that they’ll demonstrate manipulative behaviours. We see this not just in gorillas, but in other creatures with a large neocortex.’
+        </p>
+    </div>
+
+    <div class="passage-section">
+        <h3>Paragraph B</h3>
+        <p>
+            Human societies may appear to disapprove of lying, but that doesn’t mean we don’t all do it. And it seems that the ability, or at least the desire to deceive, starts from an early age. In one study run by psychologist Kang Lee, children were individually brought into a laboratory and asked to face a wall. They were asked to guess what toy one of Lee’s fellow researchers had placed on a table behind them – for example, a fluffy cat or dog. The researcher would then announce they had to leave the lab to take a phone call, reminding the child not to turn around. The research team were well aware that many children would be unable to resist peeking at the toy. Secret cameras showed that 30% of two-year-old children lied about not looking. This went up to 50% for three-year-olds and almost 80% of eight-year-olds. Interestingly, whereas the younger children simply named the toy and denied taking a peek, the older ones came up with some interesting reasons to explain how they had identified the toy correctly. Lee is reassured by this trend, seeing it as evidence in each case that the cognitive growth of a human child is progressing as it should. Parents, of course, may not be so pleased.
+        </p>
+    </div>
+
+    <div class="passage-section">
+        <h3>Paragraph C</h3>
+        <p>
+            Adults, however, can hardly criticise children. According to Professor Richard Wiseman, it appears that adults typically tell two major lies per day, and that one third of adult conversations contain an element of dishonesty. Other research indicates that spouses lie in one out of every 10 interactions. This probably comes as no surprise to Tali Sharot at University College London, who has run a series of experiments proving we become desensitised to lying over time. She has found that while we might initially experience a sense of shame about small lies, this feeling eventually wears off. The result, Sharot has found, is that we progress to more serious ones.
+        </p>
+    </div>
+
+    <div class="passage-section">
+        <h3>Paragraph D</h3>
+        <p>
+            Other researchers, including Tim Levine at the University of Alabama, have analysed our motives for lying. By far the most common is our desire to cover up our own wrongdoing. Second to this are lies we tell to gain economic advantage – we might lie during an interview to increase the chances of getting a job. Interestingly, ‘white lies’, the kind we tell to avoid hurting people’s feelings, account only for a small percentage of our untruths. But if we recognise our own tendency to lie, why don’t we recognise it in others? Professor Goodger thinks it has something to do with our strong desire for certain information we hear to be true, even when we might suspect it isn’t. This is because we might be ‘comforted by others’ lies or excited by the promise of a good outcome’, Goodger says.
+        </p>
+    </div>
+
+    <div class="passage-section">
+        <h3>Paragraph E</h3>
+        <p>
+            We might not expect ordinary people to be good at recognising lies, but what about people whose job it is to investigate the behavior of others? Paul Ekman is a psychologist from the University of California. As part of his research into deception, he has invited a range of experts to view videos of people telling lies and of others telling the truth. Among the experts have been judges, psychiatrists and people who operate polygraph machines for police investigations. None of these experts have shown they can detect dishonesty any better than people without their experience. Part of the problem is that so many myths still prevail about ‘give-away signs’ indicating that someone is lying.
+        </p>
+    </div>
+
+    <div class="passage-section">
+        <h3>Paragraph F</h3>
+        <p>
+            A common claim, for example, is that liars won’t look people in the eye during their explanations or while being questioned. Another is that they are likely to gesture as they tell their story, but so frequently that it seems unnatural – as if they are trying to convince others of their sincerity. However, many researchers have come to reject these ideas, suggesting a more effective approach is to listen to their narration style. A difficulty that liars face is having to remember exactly what they said, which is why they don’t provide as many details as a person giving an honest account would. It is also typical of liars to mentally rehearse their story, and this is why one stage follows another in apparently chronological fashion. Honest stories, however, feature revisions and repetition. Recent research has also disproved the widely believed notion that liars have a habit of fidgeting in their seats. Rather, it seems that they keep still, especially in the upper body, possibly hoping to give the impression of self-assurance. Liars also put some psychological distance between themselves and their lies. For that reason, they avoid the use of ‘I’ when narrating their stories. The reverse is true, however, when people write fake reviews of, say, a hotel or restaurant. In these instances, ‘I’ features again and again as they attempt to convince us that their experience was real.
+        </p>
+    </div>
+
+</section>
+
+<!-- QUESTIONS -->
+<section class="panel">
+
+    <h2>Questions 14–26</h2>
+
+    <p class="instruction">
+        Read the text below and answer Questions 14–26.
+    </p>
+
+    <!-- 14-18 -->
+    <div class="question-section">
+        <h3>Questions 14–18 — Matching Information</h3>
+
+        <p class="instruction">
+            Which paragraph contains the following information?
+            Choose A, B, C, D, E or F.
+        </p>
+
+        <div id="matching-info"></div>
+    </div>
+
+    <!-- 19-22 -->
+    <div class="question-section">
+        <h3>Questions 19–22 — Matching Features</h3>
+
+        <p class="instruction">
+            Match each statement with the correct researcher, A, B or C.
+            You may use any letter more than once.
+        </p>
+
+        <p>
+            A. Karen Goodger<br>
+            B. Kang Lee<br>
+            C. Tali Sharot
+        </p>
+
+        <div id="matching-features"></div>
+    </div>
+
+    <!-- 23-26 -->
+    <div class="question-section">
+        <h3>Questions 23–26 — Summary Completion</h3>
+
+        <p class="instruction">
+            Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.
+        </p>
+
+        <h3 style="border:none;">Signs that someone is lying</h3>
+
+        <p style="line-height:1.8;">
+            It is commonly claimed that people who are lying will avoid making eye contact with others and will
+            <span style="display:inline-block;width:130px;">
+                <input id="q23" type="text" placeholder="23. Answer">
+            </span>
+            a lot. Many researchers now disagree with these claims. Instead they analyse the way people tell their stories. For example, liars tend to offer fewer
+            <span style="display:inline-block;width:130px;">
+                <input id="q24" type="text" placeholder="24. Answer">
+            </span>
+            than people who are telling the truth. However, each
+            <span style="display:inline-block;width:130px;">
+                <input id="q25" type="text" placeholder="25. Answer">
+            </span>
+            of their story seems to be in order, because they have carefully planned what they want to say. And contrary to what many people believe, liars often remain
+            <span style="display:inline-block;width:130px;">
+                <input id="q26" type="text" placeholder="26. Answer">
+            </span>
+            as they lie, perhaps in the belief that they will come across as more confident than they really are.
+        </p>
+
+        <div id="feedback23" class="feedback"></div>
+        <div id="feedback24" class="feedback"></div>
+        <div id="feedback25" class="feedback"></div>
+        <div id="feedback26" class="feedback"></div>
+    </div>
+
+    <div class="bottom-buttons">
+        <button class="submit-btn" onclick="submitTest()">Submit Test</button>
+        <button class="reset-btn" onclick="resetTest()">Reset Answers</button>
+    </div>
+
+    <div class="result" id="result">
+        <h2>Test Result</h2>
+        <div class="score" id="score">0 / 13</div>
+        <p id="percentage"></p>
+        <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <p id="resultMessage"></p>
+    </div>
+
+</section>
+</main>
+
+<script>
+
+// QUESTIONS 14–18
+const matchingInfo = [
+    {
+        number: 14,
+        text: "Details regarding the frequency at which the average person tends to lie"
+    },
+    {
+        number: 15,
+        text: "A reference to an experiment testing the lie-detecting skills of various professional groups"
+    },
+    {
+        number: 16,
+        text: "An explanation of why people might frequently refer to themselves when lying"
+    },
+    {
+        number: 17,
+        text: "Examples of the reasons why some people might choose to lie to others"
+    },
+    {
+        number: 18,
+        text: "A description of an experiment that gave participants the opportunity to lie"
+    }
+];
+
+// QUESTIONS 19–22
+const matchingFeatures = [
+    {
+        number: 19,
+        text: "Guilt often diminishes as people become used to telling lies."
+    },
+    {
+        number: 20,
+        text: "People’s need to feel reassured and hopeful makes them susceptible to lies."
+    },
+    {
+        number: 21,
+        text: "More intelligent species are more likely to be deceptive."
+    },
+    {
+        number: 22,
+        text: "The increasing sophistication of lying is part of normal development."
+    }
+];
+
+// ANSWER KEY WITH EVIDENCE AND EXPLANATIONS
+const correctAnswers = {
+
+    14: {
+        answer: "C",
+        evidence: "Adults typically tell two major lies per day, and one third of adult conversations contain an element of dishonesty.",
+        explanation: "Paragraph C gives statistics about how frequently adults lie. It mentions two major lies per day and one third of conversations."
+    },
+
+    15: {
+        answer: "E",
+        evidence: "He has invited a range of experts to view videos of people telling lies and of others telling the truth. Among the experts have been judges, psychiatrists and people who operate polygraph machines.",
+        explanation: "Paragraph E describes an experiment involving professional groups such as judges, psychiatrists and polygraph operators. They were tested to see how well they could detect lies."
+    },
+
+    16: {
+        answer: "F",
+        evidence: "In these instances, ‘I’ features again and again as they attempt to convince us that their experience was real.",
+        explanation: "Paragraph F explains that people writing fake reviews repeatedly use ‘I’ to make their false experiences sound real."
+    },
+
+    17: {
+        answer: "D",
+        evidence: "The most common is our desire to cover up our own wrongdoing. Second to this are lies we tell to gain economic advantage.",
+        explanation: "Paragraph D lists reasons for lying: hiding wrongdoing, gaining economic advantage and avoiding hurting people's feelings."
+    },
+
+    18: {
+        answer: "B",
+        evidence: "Children were asked to face a wall and not turn around. Secret cameras showed that some children lied about not looking.",
+        explanation: "Paragraph B describes Kang Lee's experiment. Children had the opportunity to look at a toy secretly and then lie about it."
+    },
+
+    19: {
+        answer: "C",
+        evidence: "We might initially experience a sense of shame about small lies, this feeling eventually wears off.",
+        explanation: "Tali Sharot found that the feeling of shame becomes weaker over time as people become accustomed to lying."
+    },
+
+    20: {
+        answer: "A",
+        evidence: "We might be ‘comforted by others’ lies or excited by the promise of a good outcome’.",
+        explanation: "Karen Goodger explains that people may believe lies because they want reassurance or hope for a positive outcome."
+    },
+
+    21: {
+        answer: "A",
+        evidence: "For animals with higher brain functions, there’s also a higher probability that they’ll demonstrate manipulative behaviours.",
+        explanation: "Karen Goodger connects higher brain functions with a greater likelihood of manipulative or deceptive behaviour."
+    },
+
+    22: {
+        answer: "B",
+        evidence: "Lee is reassured by this trend, seeing it as evidence in each case that the cognitive growth of a human child is progressing as it should.",
+        explanation: "Kang Lee believes that children's increasingly sophisticated lies are evidence of normal cognitive development."
+    },
+
+    23: {
+        answer: "gesture",
+        evidence: "They are likely to gesture as they tell their story, but so frequently that it seems unnatural.",
+        explanation: "The passage says that people commonly believe liars gesture excessively. The word ‘gesture’ completes the summary."
+    },
+
+    24: {
+        answer: "details",
+        evidence: "They don’t provide as many details as a person giving an honest account would.",
+        explanation: "Liars tend to give fewer details than people telling the truth. The word ‘details’ appears directly in the passage."
+    },
+
+    25: {
+        answer: "stage",
+        evidence: "One stage follows another in apparently chronological fashion.",
+        explanation: "Liars mentally rehearse their stories, so one stage follows another in an organised order."
+    },
+
+    26: {
+        answer: "still",
+        evidence: "It seems that they keep still, especially in the upper body.",
+        explanation: "The passage says liars often remain still instead of fidgeting, possibly to appear confident."
+    }
+};
+
+// CREATE QUESTIONS 14–18
+const infoContainer = document.getElementById("matching-info");
+
+matchingInfo.forEach(q => {
+    infoContainer.innerHTML += `
+        <div class="question" id="box${q.number}">
+            <p><strong>${q.number}.</strong> ${q.text}</p>
+            <select id="q${q.number}">
+                <option value="">Choose paragraph</option>
+                ${["A","B","C","D","E","F"].map(letter =>
+                    `<option value="${letter}">${letter}</option>`
+                ).join("")}
+            </select>
+            <div class="feedback" id="feedback${q.number}"></div>
+        </div>
+    `;
+});
+
+// CREATE QUESTIONS 19–22
+const featuresContainer = document.getElementById("matching-features");
+
+matchingFeatures.forEach(q => {
+    featuresContainer.innerHTML += `
+        <div class="question" id="box${q.number}">
+            <p><strong>${q.number}.</strong> ${q.text}</p>
+            <div class="options">
+                ${["A","B","C"].map(letter => `
+                    <label>
+                        <input type="radio" name="q${q.number}" value="${letter}">
+                        ${letter}
+                    </label>
+                `).join("")}
+            </div>
+            <div class="feedback" id="feedback${q.number}"></div>
+        </div>
+    `;
+});
+
+// NORMALIZE ANSWERS
+function normalizeAnswer(value) {
+    return String(value || "")
+        .trim()
+        .toLowerCase()
+        .replace(/[.,!?]/g, "");
+}
+
+// GET USER ANSWER
+function getUserAnswer(number) {
+
+    if (number >= 14 && number <= 18) {
+        return document.getElementById("q" + number).value;
+    }
+
+    if (number >= 19 && number <= 22) {
+        const selected = document.querySelector(
+            `input[name="q${number}"]:checked`
+        );
+        return selected ? selected.value : "";
+    }
+
+    return document.getElementById("q" + number).value;
+}
+
+// CHECK ANSWERS
+function checkAnswers() {
+
+    let score = 0;
+
+    for (let number = 14; number <= 26; number++) {
+
+        const userAnswer = getUserAnswer(number);
+        const correctAnswer = correctAnswers[number].answer;
+
+        const isCorrect =
+            normalizeAnswer(userAnswer) ===
+            normalizeAnswer(correctAnswer);
+
+        const box = document.getElementById("box" + number);
+        const feedback = document.getElementById("feedback" + number);
+
+        if (isCorrect) {
+            score++;
+            if (box) {
+                box.classList.remove("wrong");
+                box.classList.add("correct");
+            }
+
+            if (number >= 23) {
+                const input = document.getElementById("q" + number);
+                input.classList.remove("wrong");
+                input.classList.add("correct");
+            }
+
+            feedback.className = "feedback correct-feedback";
+            feedback.innerHTML = `
+                <strong>✓ Correct Answer</strong>
+                Your answer: ${correctAnswer}<br>
+                <b>Explanation:</b> ${correctAnswers[number].explanation}
+                <br><br>
+                <b>Text evidence:</b> "${correctAnswers[number].evidence}"
+            `;
+
+        } else {
+
+            if (box) {
+                box.classList.remove("correct");
+                box.classList.add("wrong");
+            }
+
+            if (number >= 23) {
+                const input = document.getElementById("q" + number);
+                input.classList.remove("correct");
+                input.classList.add("wrong");
+            }
+
+            feedback.className = "feedback wrong-feedback";
+            feedback.innerHTML = `
+                <strong>✗ Incorrect Answer</strong>
+                Your answer: ${userAnswer || "No answer"}<br>
+                <b>Correct answer:</b> ${correctAnswer}<br>
+                <b>Explanation:</b> ${correctAnswers[number].explanation}
+                <br><br>
+                <b>Text evidence:</b> "${correctAnswers[number].evidence}"
+            `;
+        }
+    }
+
+    // SHOW RESULT
+    const percentage = Math.round((score / 13) * 100);
+
+    document.getElementById("score").textContent =
+        score + " / 13";
+
+    document.getElementById("percentage").textContent =
+        "Your result: " + percentage + "%";
+
+    document.getElementById("progressBar").style.width =
+        percentage + "%";
+
+    let message = "";
+
+    if (score >= 12) {
+        message = "Excellent! Outstanding performance!";
+    } else if (score >= 10) {
+        message = "Very good! Keep practising!";
+    } else if (score >= 7) {
+        message = "Good effort! You can improve!";
+    } else {
+        message = "Keep practising. Try again!";
+    }
+
+    document.getElementById("resultMessage").textContent = message;
+    document.getElementById("result").style.display = "block";
+
+    document.getElementById("result").scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+    // DISABLE ANSWERS AFTER SUBMISSION
+    document.querySelectorAll("input, select").forEach(element => {
+        element.disabled = true;
+    });
+}
+
+// SUBMIT WITH CONFIRMATION
+let submitted = false;
+
+function submitTest() {
+
+    if (submitted) {
+        return;
+    }
+
+    const confirmFinish = confirm(
+        "Are you sure you want to finish the test and check your answers?"
+    );
+
+    if (!confirmFinish) {
+        return;
+    }
+
+    submitted = true;
+
+    clearInterval(timerInterval);
+
+    checkAnswers();
+}
+
+// RESET TEST
+function resetTest() {
+
+    const confirmReset = confirm(
+        "Are you sure you want to reset all your answers?"
+    );
+
+    if (!confirmReset) {
+        return;
+    }
+
+    submitted = false;
+
+    document.querySelectorAll("input, select").forEach(element => {
+        element.disabled = false;
+        element.classList.remove("correct", "wrong");
+
+        if (element.type === "radio") {
+            element.checked = false;
+        } else {
+            element.value = "";
+        }
+    });
+
+    document.querySelectorAll(".question").forEach(box => {
+        box.classList.remove("correct", "wrong");
+    });
+
+    document.querySelectorAll(".feedback").forEach(feedback => {
+        feedback.className = "feedback";
+        feedback.innerHTML = "";
+    });
+
+    document.getElementById("result").style.display = "none";
+
+    // RESTART TIMER
+    clearInterval(timerInterval);
+    timeLeft = 20 * 60;
+    updateTimer();
+    startTimer();
+}
+
+// TIMER
+let timeLeft = 20 * 60;
+let timerInterval;
+
+function updateTimer() {
+
+    const minutes = Math.floor(timeLeft / 60);
+    const seconds = timeLeft % 60;
+
+    const timer = document.getElementById("timer");
+
+    timer.textContent =
+        String(minutes).padStart(2, "0") + ":" +
+        String(seconds).padStart(2, "0");
+
+    if (timeLeft <= 60) {
+        timer.classList.add("warning");
+    } else {
+        timer.classList.remove("warning");
+    }
+}
+
+function startTimer() {
+
+    timerInterval = setInterval(() => {
+
+        if (submitted) {
+            clearInterval(timerInterval);
+            return;
+        }
+
+        timeLeft--;
+        updateTimer();
+
+        if (timeLeft <= 0) {
+            clearInterval(timerInterval);
+
+            if (!submitted) {
+                submitted = true;
+                alert("Time is up! Your answers will now be checked.");
+                checkAnswers();
+            }
+        }
+
+    }, 1000);
+}
+
+updateTimer();
+startTimer();
+
+</script>
+
+</body>
+</html>
